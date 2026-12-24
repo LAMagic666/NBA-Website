@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1b3e"/>
+      <stop offset="0.5" stop-color="#1d2f6b"/>
+      <stop offset="1" stop-color="#5b1a2e"/>
+    </linearGradient>
+    <radialGradient id="ball" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#f78c4b"/>
+      <stop offset="1" stop-color="#c25a1d"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.25" stroke-width="3" fill="none">
+    <line x1="0" y1="330" x2="1200" y2="330"/>
+    <rect x="480" y="230" width="240" height="100"/>
+    <circle cx="600" cy="330" r="70"/>
+    <path d="M380 330 A 220 220 0 0 1 820 330"/>
+  </g>
+  <g transform="translate(880 90)">
+    <circle r="85" fill="url(#ball)" stroke="#5a2c10" stroke-width="3"/>
+    <path d="M-85 0 H85 M0 -85 V85 M-60 -60 Q0 0 -60 60 M60 -60 Q0 0 60 60" stroke="#5a2c10" stroke-width="4" fill="none"/>
+  </g>
+  <text x="70" y="150" font-family="Arial Black, Arial" font-size="72" font-weight="900" fill="#ffffff" letter-spacing="4">NBA LEGENDS</text>
+  <text x="74" y="205" font-family="Arial" font-size="30" fill="#f5c542" letter-spacing="10">NBA 历史传奇球星数据中心</text>
+  <text x="74" y="250" font-family="Arial" font-size="18" fill="#c9d4f0">REGULAR SEASON · PLAYOFFS · TEAMS · HONORS</text>
+</svg>

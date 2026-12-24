@@ -1,0 +1,2358 @@
+[
+ {
+  "name": "A.C. Green",
+  "source": "hist"
+ },
+ {
+  "name": "Aaron Gordon",
+  "source": "current"
+ },
+ {
+  "name": "Aaron Nesmith",
+  "source": "current"
+ },
+ {
+  "name": "Aaron Wiggins",
+  "source": "current"
+ },
+ {
+  "name": "Ace Bailey",
+  "source": "current"
+ },
+ {
+  "name": "Adrian Dantley*",
+  "source": "hist"
+ },
+ {
+  "name": "Ajay Mitchell",
+  "source": "current"
+ },
+ {
+  "name": "Al Harrington",
+  "source": "hist"
+ },
+ {
+  "name": "Al Jefferson",
+  "source": "hist"
+ },
+ {
+  "name": "Alex English*",
+  "source": "hist"
+ },
+ {
+  "name": "Alex Sarr",
+  "source": "current"
+ },
+ {
+  "name": "Allan Houston",
+  "source": "hist"
+ },
+ {
+  "name": "Allen Iverson*",
+  "source": "hist"
+ },
+ {
+  "name": "Alonzo Mourning*",
+  "source": "hist"
+ },
+ {
+  "name": "Alperen Sengun",
+  "source": "current"
+ },
+ {
+  "name": "Alvan Adams",
+  "source": "hist"
+ },
+ {
+  "name": "Alvin Robertson",
+  "source": "hist"
+ },
+ {
+  "name": "Amar'e Stoudemire",
+  "source": "hist"
+ },
+ {
+  "name": "Amen Thompson",
+  "source": "current"
+ },
+ {
+  "name": "Andre Iguodala",
+  "source": "hist"
+ },
+ {
+  "name": "Andre Miller",
+  "source": "hist"
+ },
+ {
+  "name": "Andrew Nembhard",
+  "source": "current"
+ },
+ {
+  "name": "Andrew Wiggins",
+  "source": "current"
+ },
+ {
+  "name": "Anfernee Hardaway",
+  "source": "hist"
+ },
+ {
+  "name": "Anfernee Simons",
+  "source": "current"
+ },
+ {
+  "name": "Antawn Jamison",
+  "source": "hist"
+ },
+ {
+  "name": "Anthony Black",
+  "source": "current"
+ },
+ {
+  "name": "Anthony Davis",
+  "source": "current"
+ },
+ {
+  "name": "Anthony Edwards",
+  "source": "current"
+ },
+ {
+  "name": "Antoine Carr",
+  "source": "hist"
+ },
+ {
+  "name": "Antoine Walker",
+  "source": "hist"
+ },
+ {
+  "name": "Antonio McDyess",
+  "source": "hist"
+ },
+ {
+  "name": "Archie Clark",
+  "source": "hist"
+ },
+ {
+  "name": "Armen Gilliam",
+  "source": "hist"
+ },
+ {
+  "name": "Artis Gilmore*",
+  "source": "hist"
+ },
+ {
+  "name": "Austin Carr",
+  "source": "hist"
+ },
+ {
+  "name": "Austin Reaves",
+  "source": "current"
+ },
+ {
+  "name": "Avery Johnson",
+  "source": "hist"
+ },
+ {
+  "name": "Ayo Dosunmu",
+  "source": "current"
+ },
+ {
+  "name": "Bailey Howell*",
+  "source": "hist"
+ },
+ {
+  "name": "Bam Adebayo",
+  "source": "current"
+ },
+ {
+  "name": "Baron Davis",
+  "source": "hist"
+ },
+ {
+  "name": "Ben Gordon",
+  "source": "hist"
+ },
+ {
+  "name": "Bennedict Mathurin",
+  "source": "current"
+ },
+ {
+  "name": "Benoit Benjamin",
+  "source": "hist"
+ },
+ {
+  "name": "Bernard King*",
+  "source": "hist"
+ },
+ {
+  "name": "Bilal Coulibaly",
+  "source": "current"
+ },
+ {
+  "name": "Bill Bridges",
+  "source": "hist"
+ },
+ {
+  "name": "Bill Cartwright",
+  "source": "hist"
+ },
+ {
+  "name": "Bill Laimbeer",
+  "source": "hist"
+ },
+ {
+  "name": "Bill Russell",
+  "source": "legend"
+ },
+ {
+  "name": "Bill Russell*",
+  "source": "hist"
+ },
+ {
+  "name": "Bill Sharman*",
+  "source": "hist"
+ },
+ {
+  "name": "Bill Walton",
+  "source": "legend"
+ },
+ {
+  "name": "Billy Cunningham*",
+  "source": "hist"
+ },
+ {
+  "name": "Billy Knight",
+  "source": "hist"
+ },
+ {
+  "name": "Bingo Smith",
+  "source": "hist"
+ },
+ {
+  "name": "Blake Griffin",
+  "source": "hist"
+ },
+ {
+  "name": "Bob Boozer",
+  "source": "hist"
+ },
+ {
+  "name": "Bob Cousy",
+  "source": "legend"
+ },
+ {
+  "name": "Bob Cousy*",
+  "source": "hist"
+ },
+ {
+  "name": "Bob Dandridge",
+  "source": "hist"
+ },
+ {
+  "name": "Bob Lanier*",
+  "source": "hist"
+ },
+ {
+  "name": "Bob Love",
+  "source": "hist"
+ },
+ {
+  "name": "Bob McAdoo",
+  "source": "legend"
+ },
+ {
+  "name": "Bob McAdoo*",
+  "source": "hist"
+ },
+ {
+  "name": "Bob Pettit*",
+  "source": "hist"
+ },
+ {
+  "name": "Bobby Portis",
+  "source": "current"
+ },
+ {
+  "name": "Boris Diaw",
+  "source": "hist"
+ },
+ {
+  "name": "Brad Daugherty",
+  "source": "hist"
+ },
+ {
+  "name": "Brad Miller",
+  "source": "hist"
+ },
+ {
+  "name": "Bradley Beal",
+  "source": "current"
+ },
+ {
+  "name": "Brandin Podziemski",
+  "source": "current"
+ },
+ {
+  "name": "Brandon Ingram",
+  "source": "current"
+ },
+ {
+  "name": "Brandon Miller",
+  "source": "current"
+ },
+ {
+  "name": "Brandon Williams",
+  "source": "current"
+ },
+ {
+  "name": "Brian Winters",
+  "source": "hist"
+ },
+ {
+  "name": "Brice Sensabaugh",
+  "source": "current"
+ },
+ {
+  "name": "Brook Lopez",
+  "source": "hist"
+ },
+ {
+  "name": "Buck Williams",
+  "source": "hist"
+ },
+ {
+  "name": "Byron Scott",
+  "source": "hist"
+ },
+ {
+  "name": "CJ McCollum",
+  "source": "current"
+ },
+ {
+  "name": "Cade Cunningham",
+  "source": "current"
+ },
+ {
+  "name": "Calvin Murphy*",
+  "source": "hist"
+ },
+ {
+  "name": "Calvin Natt",
+  "source": "hist"
+ },
+ {
+  "name": "Cam Thomas",
+  "source": "current"
+ },
+ {
+  "name": "Cameron Johnson",
+  "source": "current"
+ },
+ {
+  "name": "Caris LeVert",
+  "source": "current"
+ },
+ {
+  "name": "Carlos Boozer",
+  "source": "hist"
+ },
+ {
+  "name": "Carmelo Anthony",
+  "source": "hist"
+ },
+ {
+  "name": "Caron Butler",
+  "source": "hist"
+ },
+ {
+  "name": "Cazzie Russell",
+  "source": "hist"
+ },
+ {
+  "name": "Cedric Ceballos",
+  "source": "hist"
+ },
+ {
+  "name": "Cedric Coward",
+  "source": "current"
+ },
+ {
+  "name": "Cedric Maxwell",
+  "source": "hist"
+ },
+ {
+  "name": "Charles Barkley*",
+  "source": "hist"
+ },
+ {
+  "name": "Charles Oakley",
+  "source": "hist"
+ },
+ {
+  "name": "Charlie Scott",
+  "source": "hist"
+ },
+ {
+  "name": "Chauncey Billups",
+  "source": "hist"
+ },
+ {
+  "name": "Chet Holmgren",
+  "source": "current"
+ },
+ {
+  "name": "Chet Walker*",
+  "source": "hist"
+ },
+ {
+  "name": "Chris Bosh",
+  "source": "hist"
+ },
+ {
+  "name": "Chris Gatling",
+  "source": "hist"
+ },
+ {
+  "name": "Chris Mullin*",
+  "source": "hist"
+ },
+ {
+  "name": "Chris Paul",
+  "source": "hist"
+ },
+ {
+  "name": "Chris Webber",
+  "source": "hist"
+ },
+ {
+  "name": "Christian Braun",
+  "source": "current"
+ },
+ {
+  "name": "Christian Laettner",
+  "source": "hist"
+ },
+ {
+  "name": "Chuck Person",
+  "source": "hist"
+ },
+ {
+  "name": "Clarence Weatherspoon",
+  "source": "hist"
+ },
+ {
+  "name": "Cliff Hagan*",
+  "source": "hist"
+ },
+ {
+  "name": "Cliff Robinson",
+  "source": "hist"
+ },
+ {
+  "name": "Clifford Robinson",
+  "source": "hist"
+ },
+ {
+  "name": "Clyde Drexler*",
+  "source": "hist"
+ },
+ {
+  "name": "Clyde Lovellette*",
+  "source": "hist"
+ },
+ {
+  "name": "Coby White",
+  "source": "current"
+ },
+ {
+  "name": "Collin Gillespie",
+  "source": "current"
+ },
+ {
+  "name": "Collin Sexton",
+  "source": "current"
+ },
+ {
+  "name": "Cooper Flagg",
+  "source": "current"
+ },
+ {
+  "name": "Corey Maggette",
+  "source": "hist"
+ },
+ {
+  "name": "Corliss Williamson",
+  "source": "hist"
+ },
+ {
+  "name": "Cuttino Mobley",
+  "source": "hist"
+ },
+ {
+  "name": "D'Angelo Russell",
+  "source": "current"
+ },
+ {
+  "name": "Dale Ellis",
+  "source": "hist"
+ },
+ {
+  "name": "Damian Lillard",
+  "source": "current"
+ },
+ {
+  "name": "Damon Stoudamire",
+  "source": "hist"
+ },
+ {
+  "name": "Dan Issel*",
+  "source": "hist"
+ },
+ {
+  "name": "Dan Majerle",
+  "source": "hist"
+ },
+ {
+  "name": "Dan Roundfield",
+  "source": "hist"
+ },
+ {
+  "name": "Daniel Gafford",
+  "source": "current"
+ },
+ {
+  "name": "Danny Ainge",
+  "source": "hist"
+ },
+ {
+  "name": "Danny Granger",
+  "source": "hist"
+ },
+ {
+  "name": "Danny Manning",
+  "source": "hist"
+ },
+ {
+  "name": "Darius Garland",
+  "source": "current"
+ },
+ {
+  "name": "Darrell Griffith",
+  "source": "hist"
+ },
+ {
+  "name": "Dave Bing",
+  "source": "legend"
+ },
+ {
+  "name": "Dave Bing*",
+  "source": "hist"
+ },
+ {
+  "name": "Dave Cowens",
+  "source": "legend"
+ },
+ {
+  "name": "Dave Cowens*",
+  "source": "hist"
+ },
+ {
+  "name": "Dave DeBusschere*",
+  "source": "hist"
+ },
+ {
+  "name": "David Lee",
+  "source": "hist"
+ },
+ {
+  "name": "David Robinson*",
+  "source": "hist"
+ },
+ {
+  "name": "David Thompson*",
+  "source": "hist"
+ },
+ {
+  "name": "David Wesley",
+  "source": "hist"
+ },
+ {
+  "name": "David West",
+  "source": "hist"
+ },
+ {
+  "name": "De'Aaron Fox",
+  "source": "current"
+ },
+ {
+  "name": "De'Andre Hunter",
+  "source": "current"
+ },
+ {
+  "name": "De'Anthony Melton",
+  "source": "current"
+ },
+ {
+  "name": "DeMar DeRozan",
+  "source": "hist"
+ },
+ {
+  "name": "DeMarcus Cousins",
+  "source": "hist"
+ },
+ {
+  "name": "Deandre Ayton",
+  "source": "current"
+ },
+ {
+  "name": "Dejounte Murray",
+  "source": "current"
+ },
+ {
+  "name": "Dell Curry",
+  "source": "hist"
+ },
+ {
+  "name": "Deni Avdija",
+  "source": "current"
+ },
+ {
+  "name": "Dennis Johnson*",
+  "source": "hist"
+ },
+ {
+  "name": "Dennis Rodman",
+  "source": "legend"
+ },
+ {
+  "name": "Dennis Schroder",
+  "source": "current"
+ },
+ {
+  "name": "Derek Fisher",
+  "source": "hist"
+ },
+ {
+  "name": "Derek Harper",
+  "source": "hist"
+ },
+ {
+  "name": "Deron Williams",
+  "source": "hist"
+ },
+ {
+  "name": "Derrick Coleman",
+  "source": "hist"
+ },
+ {
+  "name": "Derrick McKey",
+  "source": "hist"
+ },
+ {
+  "name": "Derrick White",
+  "source": "current"
+ },
+ {
+  "name": "Desmond Bane",
+  "source": "current"
+ },
+ {
+  "name": "Detlef Schrempf",
+  "source": "hist"
+ },
+ {
+  "name": "Devin Booker",
+  "source": "current"
+ },
+ {
+  "name": "Devin Harris",
+  "source": "hist"
+ },
+ {
+  "name": "Devin Vassell",
+  "source": "current"
+ },
+ {
+  "name": "Dick Barnett",
+  "source": "hist"
+ },
+ {
+  "name": "Dick Snyder",
+  "source": "hist"
+ },
+ {
+  "name": "Dick Van",
+  "source": "hist"
+ },
+ {
+  "name": "Dikembe Mutombo*",
+  "source": "hist"
+ },
+ {
+  "name": "Dillon Brooks",
+  "source": "current"
+ },
+ {
+  "name": "Dirk Nowitzki",
+  "source": "hist"
+ },
+ {
+  "name": "Dolph Schayes*",
+  "source": "hist"
+ },
+ {
+  "name": "Domantas Sabonis",
+  "source": "current"
+ },
+ {
+  "name": "Dominique Wilkins*",
+  "source": "hist"
+ },
+ {
+  "name": "Don Nelson*",
+  "source": "hist"
+ },
+ {
+  "name": "Don Ohl",
+  "source": "hist"
+ },
+ {
+  "name": "Donovan Clingan",
+  "source": "current"
+ },
+ {
+  "name": "Donovan Mitchell",
+  "source": "current"
+ },
+ {
+  "name": "Donte DiVincenzo",
+  "source": "current"
+ },
+ {
+  "name": "Donyell Marshall",
+  "source": "hist"
+ },
+ {
+  "name": "Doug Christie",
+  "source": "hist"
+ },
+ {
+  "name": "Drew Gooden",
+  "source": "hist"
+ },
+ {
+  "name": "Duncan Robinson",
+  "source": "current"
+ },
+ {
+  "name": "Dwight Howard",
+  "source": "hist"
+ },
+ {
+  "name": "Dwyane Wade",
+  "source": "hist"
+ },
+ {
+  "name": "Dyson Daniels",
+  "source": "current"
+ },
+ {
+  "name": "Earl Monroe",
+  "source": "legend"
+ },
+ {
+  "name": "Earl Monroe*",
+  "source": "hist"
+ },
+ {
+  "name": "Ed Macauley*",
+  "source": "hist"
+ },
+ {
+  "name": "Eddie Johnson",
+  "source": "hist"
+ },
+ {
+  "name": "Eddie Jones",
+  "source": "hist"
+ },
+ {
+  "name": "Elden Campbell",
+  "source": "hist"
+ },
+ {
+  "name": "Elgin Baylor",
+  "source": "legend"
+ },
+ {
+  "name": "Elgin Baylor*",
+  "source": "hist"
+ },
+ {
+  "name": "Elton Brand",
+  "source": "hist"
+ },
+ {
+  "name": "Elvin Hayes",
+  "source": "legend"
+ },
+ {
+  "name": "Elvin Hayes*",
+  "source": "hist"
+ },
+ {
+  "name": "Evan Mobley",
+  "source": "current"
+ },
+ {
+  "name": "Fat Lever",
+  "source": "hist"
+ },
+ {
+  "name": "Flynn Robinson",
+  "source": "hist"
+ },
+ {
+  "name": "Franz Wagner",
+  "source": "current"
+ },
+ {
+  "name": "Fred Brown",
+  "source": "hist"
+ },
+ {
+  "name": "Fred Carter",
+  "source": "hist"
+ },
+ {
+  "name": "Fred VanVleet",
+  "source": "current"
+ },
+ {
+  "name": "GG Jackson",
+  "source": "current"
+ },
+ {
+  "name": "Gail Goodrich*",
+  "source": "hist"
+ },
+ {
+  "name": "Gary Payton*",
+  "source": "hist"
+ },
+ {
+  "name": "Gene Shue",
+  "source": "hist"
+ },
+ {
+  "name": "George Gervin",
+  "source": "legend"
+ },
+ {
+  "name": "George Gervin*",
+  "source": "hist"
+ },
+ {
+  "name": "George McGinnis",
+  "source": "hist"
+ },
+ {
+  "name": "George Mikan",
+  "source": "legend"
+ },
+ {
+  "name": "George Yardley*",
+  "source": "hist"
+ },
+ {
+  "name": "Gerald Henderson",
+  "source": "hist"
+ },
+ {
+  "name": "Gerald Wallace",
+  "source": "hist"
+ },
+ {
+  "name": "Gerald Wilkins",
+  "source": "hist"
+ },
+ {
+  "name": "Giannis Antetokounmpo",
+  "source": "current"
+ },
+ {
+  "name": "Gilbert Arenas",
+  "source": "hist"
+ },
+ {
+  "name": "Glen Rice",
+  "source": "hist"
+ },
+ {
+  "name": "Glenn Robinson",
+  "source": "hist"
+ },
+ {
+  "name": "Goran Dragic",
+  "source": "hist"
+ },
+ {
+  "name": "Gradey Dick",
+  "source": "current"
+ },
+ {
+  "name": "Grant Hill",
+  "source": "hist"
+ },
+ {
+  "name": "Grant Long",
+  "source": "hist"
+ },
+ {
+  "name": "Grayson Allen",
+  "source": "current"
+ },
+ {
+  "name": "Gus Williams",
+  "source": "hist"
+ },
+ {
+  "name": "Guy Rodgers*",
+  "source": "hist"
+ },
+ {
+  "name": "Hakeem Olajuwon*",
+  "source": "hist"
+ },
+ {
+  "name": "Hal Greer*",
+  "source": "hist"
+ },
+ {
+  "name": "Happy Hairston",
+  "source": "hist"
+ },
+ {
+  "name": "Harrison Barnes",
+  "source": "current"
+ },
+ {
+  "name": "Hedo Turkoglu",
+  "source": "hist"
+ },
+ {
+  "name": "Herb Williams",
+  "source": "hist"
+ },
+ {
+  "name": "Hersey Hawkins",
+  "source": "hist"
+ },
+ {
+  "name": "Horace Grant",
+  "source": "hist"
+ },
+ {
+  "name": "Hot Rod",
+  "source": "hist"
+ },
+ {
+  "name": "Immanuel Quickley",
+  "source": "current"
+ },
+ {
+  "name": "Isiah Thomas",
+  "source": "legend"
+ },
+ {
+  "name": "Isiah Thomas*",
+  "source": "hist"
+ },
+ {
+  "name": "Ivica Zubac",
+  "source": "current"
+ },
+ {
+  "name": "J.R. Smith",
+  "source": "hist"
+ },
+ {
+  "name": "Ja Morant",
+  "source": "current"
+ },
+ {
+  "name": "Jabari Smith Jr.",
+  "source": "current"
+ },
+ {
+  "name": "Jack Marin",
+  "source": "hist"
+ },
+ {
+  "name": "Jack Sikma",
+  "source": "hist"
+ },
+ {
+  "name": "Jack Twyman*",
+  "source": "hist"
+ },
+ {
+  "name": "Jaden Ivey",
+  "source": "current"
+ },
+ {
+  "name": "Jaden McDaniels",
+  "source": "current"
+ },
+ {
+  "name": "Jaime Jaquez Jr.",
+  "source": "current"
+ },
+ {
+  "name": "Jakob Poeltl",
+  "source": "current"
+ },
+ {
+  "name": "Jalen Brunson",
+  "source": "current"
+ },
+ {
+  "name": "Jalen Duren",
+  "source": "current"
+ },
+ {
+  "name": "Jalen Green",
+  "source": "current"
+ },
+ {
+  "name": "Jalen Johnson",
+  "source": "current"
+ },
+ {
+  "name": "Jalen Rose",
+  "source": "hist"
+ },
+ {
+  "name": "Jalen Suggs",
+  "source": "current"
+ },
+ {
+  "name": "Jalen Williams",
+  "source": "current"
+ },
+ {
+  "name": "Jamaal Wilkes*",
+  "source": "hist"
+ },
+ {
+  "name": "Jamal Crawford",
+  "source": "hist"
+ },
+ {
+  "name": "Jamal Mashburn",
+  "source": "hist"
+ },
+ {
+  "name": "Jamal Murray",
+  "source": "current"
+ },
+ {
+  "name": "Jameer Nelson",
+  "source": "hist"
+ },
+ {
+  "name": "James Edwards",
+  "source": "hist"
+ },
+ {
+  "name": "James Harden",
+  "source": "hist"
+ },
+ {
+  "name": "James Worthy*",
+  "source": "hist"
+ },
+ {
+  "name": "Jared McCain",
+  "source": "current"
+ },
+ {
+  "name": "Jaren Jackson Jr.",
+  "source": "current"
+ },
+ {
+  "name": "Jarrett Allen",
+  "source": "current"
+ },
+ {
+  "name": "Jason Kidd",
+  "source": "hist"
+ },
+ {
+  "name": "Jason Richardson",
+  "source": "hist"
+ },
+ {
+  "name": "Jason Terry",
+  "source": "hist"
+ },
+ {
+  "name": "Jaylen Brown",
+  "source": "current"
+ },
+ {
+  "name": "Jaylen Wells",
+  "source": "current"
+ },
+ {
+  "name": "Jaylon Tyson",
+  "source": "current"
+ },
+ {
+  "name": "Jayson Tatum",
+  "source": "current"
+ },
+ {
+  "name": "Jeff Green",
+  "source": "hist"
+ },
+ {
+  "name": "Jeff Hornacek",
+  "source": "hist"
+ },
+ {
+  "name": "Jeff Malone",
+  "source": "hist"
+ },
+ {
+  "name": "Jeff Mullins",
+  "source": "hist"
+ },
+ {
+  "name": "Jerami Grant",
+  "source": "current"
+ },
+ {
+  "name": "Jeremiah Fears",
+  "source": "current"
+ },
+ {
+  "name": "Jermaine O'Neal",
+  "source": "hist"
+ },
+ {
+  "name": "Jerome Kersey",
+  "source": "hist"
+ },
+ {
+  "name": "Jerry Lucas*",
+  "source": "hist"
+ },
+ {
+  "name": "Jerry Sloan*",
+  "source": "hist"
+ },
+ {
+  "name": "Jerry Stackhouse",
+  "source": "hist"
+ },
+ {
+  "name": "Jerry West",
+  "source": "legend"
+ },
+ {
+  "name": "Jerry West*",
+  "source": "hist"
+ },
+ {
+  "name": "Jim Jackson",
+  "source": "hist"
+ },
+ {
+  "name": "Jim Paxson",
+  "source": "hist"
+ },
+ {
+  "name": "Jimmy Butler",
+  "source": "current"
+ },
+ {
+  "name": "Jimmy Butler III",
+  "source": "current"
+ },
+ {
+  "name": "Jimmy Walker",
+  "source": "hist"
+ },
+ {
+  "name": "Jo Jo",
+  "source": "hist"
+ },
+ {
+  "name": "Joe Barry",
+  "source": "hist"
+ },
+ {
+  "name": "Joe Dumars*",
+  "source": "hist"
+ },
+ {
+  "name": "Joe Johnson",
+  "source": "hist"
+ },
+ {
+  "name": "Joe Smith",
+  "source": "hist"
+ },
+ {
+  "name": "Joel Embiid",
+  "source": "current"
+ },
+ {
+  "name": "John Collins",
+  "source": "current"
+ },
+ {
+  "name": "John Drew",
+  "source": "hist"
+ },
+ {
+  "name": "John Havlicek*",
+  "source": "hist"
+ },
+ {
+  "name": "John Johnson",
+  "source": "hist"
+ },
+ {
+  "name": "John Long",
+  "source": "hist"
+ },
+ {
+  "name": "John Lucas",
+  "source": "hist"
+ },
+ {
+  "name": "John Salmons",
+  "source": "hist"
+ },
+ {
+  "name": "John Starks",
+  "source": "hist"
+ },
+ {
+  "name": "John Stockton*",
+  "source": "hist"
+ },
+ {
+  "name": "Johnny Davis",
+  "source": "hist"
+ },
+ {
+  "name": "Johnny Green",
+  "source": "hist"
+ },
+ {
+  "name": "Johnny Newman",
+  "source": "hist"
+ },
+ {
+  "name": "Jonathan Kuminga",
+  "source": "current"
+ },
+ {
+  "name": "Jordan Clarkson",
+  "source": "current"
+ },
+ {
+  "name": "Jordan Poole",
+  "source": "current"
+ },
+ {
+  "name": "Josh Giddey",
+  "source": "current"
+ },
+ {
+  "name": "Josh Hart",
+  "source": "current"
+ },
+ {
+  "name": "Josh Smith",
+  "source": "hist"
+ },
+ {
+  "name": "Jrue Holiday",
+  "source": "current"
+ },
+ {
+  "name": "Julius Erving*",
+  "source": "hist"
+ },
+ {
+  "name": "Julius Randle",
+  "source": "current"
+ },
+ {
+  "name": "Junior Bridgeman",
+  "source": "hist"
+ },
+ {
+  "name": "Juwan Howard",
+  "source": "hist"
+ },
+ {
+  "name": "Kareem Abdul-Jabbar*",
+  "source": "hist"
+ },
+ {
+  "name": "Karl Malone*",
+  "source": "hist"
+ },
+ {
+  "name": "Karl-Anthony Towns",
+  "source": "current"
+ },
+ {
+  "name": "Kawhi Leonard",
+  "source": "current"
+ },
+ {
+  "name": "Keegan Murray",
+  "source": "current"
+ },
+ {
+  "name": "Keith Van",
+  "source": "hist"
+ },
+ {
+  "name": "Keldon Johnson",
+  "source": "current"
+ },
+ {
+  "name": "Kelly Oubre Jr.",
+  "source": "current"
+ },
+ {
+  "name": "Kelly Tripucka",
+  "source": "hist"
+ },
+ {
+  "name": "Kendall Gill",
+  "source": "hist"
+ },
+ {
+  "name": "Kenny Anderson",
+  "source": "hist"
+ },
+ {
+  "name": "Kenny Smith",
+  "source": "hist"
+ },
+ {
+  "name": "Kevin Durant",
+  "source": "hist"
+ },
+ {
+  "name": "Kevin Garnett",
+  "source": "hist"
+ },
+ {
+  "name": "Kevin Johnson",
+  "source": "hist"
+ },
+ {
+  "name": "Kevin Loughery",
+  "source": "hist"
+ },
+ {
+  "name": "Kevin Love",
+  "source": "hist"
+ },
+ {
+  "name": "Kevin Martin",
+  "source": "hist"
+ },
+ {
+  "name": "Kevin McHale*",
+  "source": "hist"
+ },
+ {
+  "name": "Kevin Porter Jr.",
+  "source": "current"
+ },
+ {
+  "name": "Kevin Willis",
+  "source": "hist"
+ },
+ {
+  "name": "Keyonte George",
+  "source": "current"
+ },
+ {
+  "name": "Kiki Vandeweghe",
+  "source": "hist"
+ },
+ {
+  "name": "Kirk Hinrich",
+  "source": "hist"
+ },
+ {
+  "name": "Klay Thompson",
+  "source": "current"
+ },
+ {
+  "name": "Kobe Bryant",
+  "source": "hist"
+ },
+ {
+  "name": "Kon Knueppel",
+  "source": "current"
+ },
+ {
+  "name": "Kristaps Porzingis",
+  "source": "current"
+ },
+ {
+  "name": "Kyle Korver",
+  "source": "hist"
+ },
+ {
+  "name": "Kyle Kuzma",
+  "source": "current"
+ },
+ {
+  "name": "Kyle Lowry",
+  "source": "hist"
+ },
+ {
+  "name": "Kyrie Irving",
+  "source": "current"
+ },
+ {
+  "name": "Kyshawn George",
+  "source": "current"
+ },
+ {
+  "name": "LaMarcus Aldridge",
+  "source": "hist"
+ },
+ {
+  "name": "LaMelo Ball",
+  "source": "current"
+ },
+ {
+  "name": "Lamar Odom",
+  "source": "hist"
+ },
+ {
+  "name": "Larry Bird",
+  "source": "legend"
+ },
+ {
+  "name": "Larry Bird*",
+  "source": "hist"
+ },
+ {
+  "name": "Larry Foust",
+  "source": "hist"
+ },
+ {
+  "name": "Larry Hughes",
+  "source": "hist"
+ },
+ {
+  "name": "Larry Johnson",
+  "source": "hist"
+ },
+ {
+  "name": "Larry Nance",
+  "source": "hist"
+ },
+ {
+  "name": "Latrell Sprewell",
+  "source": "hist"
+ },
+ {
+  "name": "Lauri Markkanen",
+  "source": "current"
+ },
+ {
+  "name": "LeBron James",
+  "source": "hist"
+ },
+ {
+  "name": "Lenny Wilkens*",
+  "source": "hist"
+ },
+ {
+  "name": "Leroy Ellis",
+  "source": "hist"
+ },
+ {
+  "name": "Lonnie Walker IV",
+  "source": "current"
+ },
+ {
+  "name": "Lou Hudson",
+  "source": "hist"
+ },
+ {
+  "name": "Lou Williams",
+  "source": "hist"
+ },
+ {
+  "name": "Lucius Allen",
+  "source": "hist"
+ },
+ {
+  "name": "Luka Doncic",
+  "source": "current"
+ },
+ {
+  "name": "Luol Deng",
+  "source": "hist"
+ },
+ {
+  "name": "Magic Johnson",
+  "source": "legend"
+ },
+ {
+  "name": "Magic Johnson*",
+  "source": "hist"
+ },
+ {
+  "name": "Malcolm Brogdon",
+  "source": "current"
+ },
+ {
+  "name": "Malik Beasley",
+  "source": "current"
+ },
+ {
+  "name": "Malik Monk",
+  "source": "current"
+ },
+ {
+  "name": "Manu Ginobili",
+  "source": "hist"
+ },
+ {
+  "name": "Marcus Camby",
+  "source": "hist"
+ },
+ {
+  "name": "Mark Aguirre",
+  "source": "hist"
+ },
+ {
+  "name": "Mark Jackson",
+  "source": "hist"
+ },
+ {
+  "name": "Mark Price",
+  "source": "hist"
+ },
+ {
+  "name": "Mark Williams",
+  "source": "current"
+ },
+ {
+  "name": "Marques Johnson",
+  "source": "hist"
+ },
+ {
+  "name": "Matas Buzelis",
+  "source": "current"
+ },
+ {
+  "name": "Maurice Cheeks",
+  "source": "hist"
+ },
+ {
+  "name": "Maurice Lucas",
+  "source": "hist"
+ },
+ {
+  "name": "Max Christie",
+  "source": "current"
+ },
+ {
+  "name": "Maxime Raynaud",
+  "source": "current"
+ },
+ {
+  "name": "Metta World",
+  "source": "hist"
+ },
+ {
+  "name": "Michael Finley",
+  "source": "hist"
+ },
+ {
+  "name": "Michael Jordan*",
+  "source": "hist"
+ },
+ {
+  "name": "Michael Porter Jr.",
+  "source": "current"
+ },
+ {
+  "name": "Michael Redd",
+  "source": "hist"
+ },
+ {
+  "name": "Mickey Johnson",
+  "source": "hist"
+ },
+ {
+  "name": "Mikal Bridges",
+  "source": "current"
+ },
+ {
+  "name": "Mike Bantom",
+  "source": "hist"
+ },
+ {
+  "name": "Mike Bibby",
+  "source": "hist"
+ },
+ {
+  "name": "Mike Conley",
+  "source": "hist"
+ },
+ {
+  "name": "Mike Dunleavy",
+  "source": "hist"
+ },
+ {
+  "name": "Mike Gminski",
+  "source": "hist"
+ },
+ {
+  "name": "Mike Miller",
+  "source": "hist"
+ },
+ {
+  "name": "Mike Mitchell",
+  "source": "hist"
+ },
+ {
+  "name": "Mike Newlin",
+  "source": "hist"
+ },
+ {
+  "name": "Mike Woodson",
+  "source": "hist"
+ },
+ {
+  "name": "Miles Bridges",
+  "source": "current"
+ },
+ {
+  "name": "Mitch Richmond*",
+  "source": "hist"
+ },
+ {
+  "name": "Mo Williams",
+  "source": "hist"
+ },
+ {
+  "name": "Monta Ellis",
+  "source": "hist"
+ },
+ {
+  "name": "Mookie Blaylock",
+  "source": "hist"
+ },
+ {
+  "name": "Moritz Wagner",
+  "source": "current"
+ },
+ {
+  "name": "Moses Malone",
+  "source": "legend"
+ },
+ {
+  "name": "Moses Malone*",
+  "source": "hist"
+ },
+ {
+  "name": "Moses Moody",
+  "source": "current"
+ },
+ {
+  "name": "Mychal Thompson",
+  "source": "hist"
+ },
+ {
+  "name": "Myles Turner",
+  "source": "current"
+ },
+ {
+  "name": "Naji Marshall",
+  "source": "current"
+ },
+ {
+  "name": "Nate Archibald",
+  "source": "legend"
+ },
+ {
+  "name": "Nate Thurmond*",
+  "source": "hist"
+ },
+ {
+  "name": "Naz Reid",
+  "source": "current"
+ },
+ {
+  "name": "Neil Johnston*",
+  "source": "hist"
+ },
+ {
+  "name": "Nene Hilario",
+  "source": "hist"
+ },
+ {
+  "name": "Nick Anderson",
+  "source": "hist"
+ },
+ {
+  "name": "Nick Van",
+  "source": "hist"
+ },
+ {
+  "name": "Nickeil Alexander-Walker",
+  "source": "current"
+ },
+ {
+  "name": "Nikola Jokic",
+  "source": "current"
+ },
+ {
+  "name": "Nikola Vucevic",
+  "source": "current"
+ },
+ {
+  "name": "Noah Clowney",
+  "source": "current"
+ },
+ {
+  "name": "Norm Nixon",
+  "source": "hist"
+ },
+ {
+  "name": "Norman Powell",
+  "source": "current"
+ },
+ {
+  "name": "OG Anunoby",
+  "source": "current"
+ },
+ {
+  "name": "Onyeka Okongwu",
+  "source": "current"
+ },
+ {
+  "name": "Orlando Woolridge",
+  "source": "hist"
+ },
+ {
+  "name": "Oscar Robertson*",
+  "source": "hist"
+ },
+ {
+  "name": "Otis Birdsong",
+  "source": "hist"
+ },
+ {
+  "name": "Otis Thorpe",
+  "source": "hist"
+ },
+ {
+  "name": "P.J. Washington",
+  "source": "current"
+ },
+ {
+  "name": "Paolo Banchero",
+  "source": "current"
+ },
+ {
+  "name": "Pascal Siakam",
+  "source": "current"
+ },
+ {
+  "name": "Patrick Ewing*",
+  "source": "hist"
+ },
+ {
+  "name": "Pau Gasol",
+  "source": "hist"
+ },
+ {
+  "name": "Paul Arizin*",
+  "source": "hist"
+ },
+ {
+  "name": "Paul George",
+  "source": "current"
+ },
+ {
+  "name": "Paul Millsap",
+  "source": "hist"
+ },
+ {
+  "name": "Paul Pierce",
+  "source": "hist"
+ },
+ {
+  "name": "Paul Silas",
+  "source": "hist"
+ },
+ {
+  "name": "Paul Westphal",
+  "source": "hist"
+ },
+ {
+  "name": "Payton Pritchard",
+  "source": "current"
+ },
+ {
+  "name": "Peja Stojakovic",
+  "source": "hist"
+ },
+ {
+  "name": "Pete Maravich",
+  "source": "legend"
+ },
+ {
+  "name": "Pete Maravich*",
+  "source": "hist"
+ },
+ {
+  "name": "Peyton Watson",
+  "source": "current"
+ },
+ {
+  "name": "Phil Chenier",
+  "source": "hist"
+ },
+ {
+  "name": "Phil Smith",
+  "source": "hist"
+ },
+ {
+  "name": "Purvis Short",
+  "source": "hist"
+ },
+ {
+  "name": "Quentin Grimes",
+  "source": "current"
+ },
+ {
+  "name": "RJ Barrett",
+  "source": "current"
+ },
+ {
+  "name": "Randy Smith",
+  "source": "hist"
+ },
+ {
+  "name": "Rashard Lewis",
+  "source": "hist"
+ },
+ {
+  "name": "Rasheed Wallace",
+  "source": "hist"
+ },
+ {
+  "name": "Ray Allen",
+  "source": "hist"
+ },
+ {
+  "name": "Ray Scott",
+  "source": "hist"
+ },
+ {
+  "name": "Ray Williams",
+  "source": "hist"
+ },
+ {
+  "name": "Raymond Felton",
+  "source": "hist"
+ },
+ {
+  "name": "Red Kerr",
+  "source": "hist"
+ },
+ {
+  "name": "Reed Sheppard",
+  "source": "current"
+ },
+ {
+  "name": "Reggie Miller*",
+  "source": "hist"
+ },
+ {
+  "name": "Reggie Theus",
+  "source": "hist"
+ },
+ {
+  "name": "Reggie Williams",
+  "source": "hist"
+ },
+ {
+  "name": "Rex Chapman",
+  "source": "hist"
+ },
+ {
+  "name": "Richard Hamilton",
+  "source": "hist"
+ },
+ {
+  "name": "Richard Jefferson",
+  "source": "hist"
+ },
+ {
+  "name": "Richie Guerin*",
+  "source": "hist"
+ },
+ {
+  "name": "Rick Barry",
+  "source": "legend"
+ },
+ {
+  "name": "Rick Barry*",
+  "source": "hist"
+ },
+ {
+  "name": "Ricky Davis",
+  "source": "hist"
+ },
+ {
+  "name": "Ricky Pierce",
+  "source": "hist"
+ },
+ {
+  "name": "Ricky Sobers",
+  "source": "hist"
+ },
+ {
+  "name": "Rik Smits",
+  "source": "hist"
+ },
+ {
+  "name": "Robert Parish*",
+  "source": "hist"
+ },
+ {
+  "name": "Robert Reid",
+  "source": "hist"
+ },
+ {
+  "name": "Rod Strickland",
+  "source": "hist"
+ },
+ {
+  "name": "Rodney Rogers",
+  "source": "hist"
+ },
+ {
+  "name": "Rolando Blackman",
+  "source": "hist"
+ },
+ {
+  "name": "Ron Harper",
+  "source": "hist"
+ },
+ {
+  "name": "Rony Seikaly",
+  "source": "hist"
+ },
+ {
+  "name": "Rudy Gay",
+  "source": "hist"
+ },
+ {
+  "name": "Rudy Gobert",
+  "source": "current"
+ },
+ {
+  "name": "Rudy LaRusso",
+  "source": "hist"
+ },
+ {
+  "name": "Rudy Tomjanovich",
+  "source": "hist"
+ },
+ {
+  "name": "Rui Hachimura",
+  "source": "current"
+ },
+ {
+  "name": "Russell Westbrook",
+  "source": "hist"
+ },
+ {
+  "name": "Ryan Rollins",
+  "source": "current"
+ },
+ {
+  "name": "Saddiq Bey",
+  "source": "current"
+ },
+ {
+  "name": "Sam Cassell",
+  "source": "hist"
+ },
+ {
+  "name": "Sam Jones*",
+  "source": "hist"
+ },
+ {
+  "name": "Sam Lacey",
+  "source": "hist"
+ },
+ {
+  "name": "Sam Merrill",
+  "source": "current"
+ },
+ {
+  "name": "Sam Perkins",
+  "source": "hist"
+ },
+ {
+  "name": "Santi Aldama",
+  "source": "current"
+ },
+ {
+  "name": "Scoot Henderson",
+  "source": "current"
+ },
+ {
+  "name": "Scott Wedman",
+  "source": "hist"
+ },
+ {
+  "name": "Scottie Barnes",
+  "source": "current"
+ },
+ {
+  "name": "Scottie Pippen*",
+  "source": "hist"
+ },
+ {
+  "name": "Sean Elliott",
+  "source": "hist"
+ },
+ {
+  "name": "Sedale Threatt",
+  "source": "hist"
+ },
+ {
+  "name": "Shaedon Sharpe",
+  "source": "current"
+ },
+ {
+  "name": "Shai Gilgeous-Alexander",
+  "source": "current"
+ },
+ {
+  "name": "Shaquille O'Neal*",
+  "source": "hist"
+ },
+ {
+  "name": "Shareef Abdur-Rahim",
+  "source": "hist"
+ },
+ {
+  "name": "Shawn Kemp",
+  "source": "hist"
+ },
+ {
+  "name": "Shawn Marion",
+  "source": "hist"
+ },
+ {
+  "name": "Sidney Moncrief",
+  "source": "hist"
+ },
+ {
+  "name": "Sidney Wicks",
+  "source": "hist"
+ },
+ {
+  "name": "Sleepy Floyd",
+  "source": "hist"
+ },
+ {
+  "name": "Spencer Haywood*",
+  "source": "hist"
+ },
+ {
+  "name": "Stephen Curry",
+  "source": "hist"
+ },
+ {
+  "name": "Stephen Jackson",
+  "source": "hist"
+ },
+ {
+  "name": "Stephon Castle",
+  "source": "current"
+ },
+ {
+  "name": "Stephon Marbury",
+  "source": "hist"
+ },
+ {
+  "name": "Steve Francis",
+  "source": "hist"
+ },
+ {
+  "name": "Steve Nash",
+  "source": "hist"
+ },
+ {
+  "name": "Steve Smith",
+  "source": "hist"
+ },
+ {
+  "name": "Tari Eason",
+  "source": "current"
+ },
+ {
+  "name": "Tayshaun Prince",
+  "source": "hist"
+ },
+ {
+  "name": "Terrell Brandon",
+  "source": "hist"
+ },
+ {
+  "name": "Terry Cummings",
+  "source": "hist"
+ },
+ {
+  "name": "Terry Porter",
+  "source": "hist"
+ },
+ {
+  "name": "Thaddeus Young",
+  "source": "hist"
+ },
+ {
+  "name": "Thurl Bailey",
+  "source": "hist"
+ },
+ {
+  "name": "Tim Duncan",
+  "source": "hist"
+ },
+ {
+  "name": "Tim Hardaway",
+  "source": "hist"
+ },
+ {
+  "name": "Tim Hardaway Jr.",
+  "source": "current"
+ },
+ {
+  "name": "Tim Thomas",
+  "source": "hist"
+ },
+ {
+  "name": "Tiny Archibald*",
+  "source": "hist"
+ },
+ {
+  "name": "Tobias Harris",
+  "source": "current"
+ },
+ {
+  "name": "Tom Chambers",
+  "source": "hist"
+ },
+ {
+  "name": "Tom Gugliotta",
+  "source": "hist"
+ },
+ {
+  "name": "Tom Heinsohn*",
+  "source": "hist"
+ },
+ {
+  "name": "Tom Van",
+  "source": "hist"
+ },
+ {
+  "name": "Toni Kukoc",
+  "source": "hist"
+ },
+ {
+  "name": "Tony Parker",
+  "source": "hist"
+ },
+ {
+  "name": "Toumani Camara",
+  "source": "current"
+ },
+ {
+  "name": "Tracy McGrady",
+  "source": "hist"
+ },
+ {
+  "name": "Trae Young",
+  "source": "current"
+ },
+ {
+  "name": "Tre Johnson",
+  "source": "current"
+ },
+ {
+  "name": "Tre Jones",
+  "source": "current"
+ },
+ {
+  "name": "Trey Murphy III",
+  "source": "current"
+ },
+ {
+  "name": "Truck Robinson",
+  "source": "hist"
+ },
+ {
+  "name": "Ty Jerome",
+  "source": "current"
+ },
+ {
+  "name": "Tyler Herro",
+  "source": "current"
+ },
+ {
+  "name": "Tyrese Haliburton",
+  "source": "current"
+ },
+ {
+  "name": "Tyrese Maxey",
+  "source": "current"
+ },
+ {
+  "name": "Tyrone Corbin",
+  "source": "hist"
+ },
+ {
+  "name": "VJ Edgecombe",
+  "source": "current"
+ },
+ {
+  "name": "Vern Fleming",
+  "source": "hist"
+ },
+ {
+  "name": "Vern Mikkelsen*",
+  "source": "hist"
+ },
+ {
+  "name": "Vernon Maxwell",
+  "source": "hist"
+ },
+ {
+  "name": "Victor Wembanyama",
+  "source": "current"
+ },
+ {
+  "name": "Vin Baker",
+  "source": "hist"
+ },
+ {
+  "name": "Vince Carter",
+  "source": "hist"
+ },
+ {
+  "name": "Vinnie Johnson",
+  "source": "hist"
+ },
+ {
+  "name": "Vlade Divac",
+  "source": "hist"
+ },
+ {
+  "name": "Wally Szczerbiak",
+  "source": "hist"
+ },
+ {
+  "name": "Walt Bellamy*",
+  "source": "hist"
+ },
+ {
+  "name": "Walt Frazier",
+  "source": "legend"
+ },
+ {
+  "name": "Walt Frazier*",
+  "source": "hist"
+ },
+ {
+  "name": "Walter Davis",
+  "source": "hist"
+ },
+ {
+  "name": "Wayman Tisdale",
+  "source": "hist"
+ },
+ {
+  "name": "Wayne Embry*",
+  "source": "hist"
+ },
+ {
+  "name": "Wes Unseld",
+  "source": "legend"
+ },
+ {
+  "name": "Wes Unseld*",
+  "source": "hist"
+ },
+ {
+  "name": "Willie Naulls",
+  "source": "hist"
+ },
+ {
+  "name": "Willis Reed",
+  "source": "legend"
+ },
+ {
+  "name": "Willis Reed*",
+  "source": "hist"
+ },
+ {
+  "name": "Wilt Chamberlain*",
+  "source": "hist"
+ },
+ {
+  "name": "World B.",
+  "source": "hist"
+ },
+ {
+  "name": "Xavier McDaniel",
+  "source": "hist"
+ },
+ {
+  "name": "Zaccharie Risacher",
+  "source": "current"
+ },
+ {
+  "name": "Zach LaVine",
+  "source": "current"
+ },
+ {
+  "name": "Zach Randolph",
+  "source": "hist"
+ },
+ {
+  "name": "Zion Williamson",
+  "source": "current"
+ },
+ {
+  "name": "Zydrunas Ilgauskas",
+  "source": "hist"
+ }
+]

@@ -1,0 +1,587 @@
+/* ============================================================
+ * teams.css —— 球队数据页「联盟星图」
+ * 视觉：深色星图底 + 每队主色发光 + 冠军旗帜墙
+ * 刻意不走蓝白：底色压到近黑，颜色全部来自球队自己的主色
+ * ============================================================ */
+
+.tm-page { color: #e8eeff; position: relative; }
+
+/* 整页的微光背景：两团大范围色光，避免整块死黑 */
+.tm-page::before {
+  content: "";
+  position: absolute;
+  left: 50%; top: -140px;
+  width: 1200px; height: 620px;
+  transform: translateX(-50%);
+  pointer-events: none;
+  background:
+    radial-gradient(420px 300px at 22% 30%, rgba(245, 197, 66, .13), transparent 70%),
+    radial-gradient(520px 340px at 78% 10%, rgba(85, 37, 131, .35), transparent 72%);
+  z-index: 0;
+}
+.tm-page > * { position: relative; z-index: 1; }
+
+/* ---------- 页头 ---------- */
+.tm-hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 40px 34px 30px;
+  border-radius: 22px;
+  overflow: hidden;
+  background:
+    radial-gradient(620px 320px at 12% 0%, rgba(245, 197, 66, .16), transparent 70%),
+    radial-gradient(680px 380px at 92% 110%, rgba(29, 78, 216, .32), transparent 72%),
+    linear-gradient(160deg, #0a1124 0%, #0d1730 60%, #0a1124 100%);
+  border: 1px solid rgba(255, 255, 255, .07);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, .45);
+}
+.tm-hero-glow {
+  position: absolute;
+  right: -80px; top: -120px;
+  width: 360px; height: 360px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(245, 197, 66, .28), transparent 62%);
+  filter: blur(6px);
+  pointer-events: none;
+}
+.tm-hero-text { position: relative; z-index: 1; }
+.tm-kicker {
+  display: inline-block;
+  font-size: 10.5px;
+  letter-spacing: 3px;
+  color: #f5c542;
+  border: 1px solid rgba(245, 197, 66, .38);
+  border-radius: 20px;
+  padding: 4px 12px;
+  margin-bottom: 14px;
+}
+.tm-hero h1 {
+  font-size: 52px;
+  line-height: 1.08;
+  letter-spacing: 4px;
+  color: #fff;
+  text-shadow: 0 18px 46px rgba(0, 0, 0, .55);
+}
+.tm-hero h1 em {
+  font-style: normal;
+  background: linear-gradient(180deg, #fff7da 0%, #f5c542 52%, #c07a00 100%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 10px 26px rgba(245, 166, 35, .35));
+}
+.tm-sub {
+  margin-top: 12px;
+  font-size: 13.5px;
+  line-height: 1.9;
+  color: #9fb0d8;
+}
+.tm-stats {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 0;
+  padding-bottom: 6px;
+}
+.tm-stats div {
+  padding: 0 18px;
+  text-align: right;
+  border-left: 1px solid rgba(255, 255, 255, .1);
+}
+.tm-stats div:first-child { border-left: none; }
+.tm-stats b {
+  display: block;
+  font-size: 32px;
+  line-height: 1.1;
+  color: #fff;
+  text-shadow: 0 0 26px rgba(245, 197, 66, .35);
+}
+.tm-stats span { font-size: 11.5px; color: #8fa0c6; }
+
+/* ---------- 小标题 ---------- */
+.tm-sec {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 30px 0 14px;
+  font-size: 19px;
+  color: #fff;
+  letter-spacing: .5px;
+}
+.tm-sec::before {
+  content: "";
+  width: 4px; height: 18px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #ffe08a, #d97800);
+  transform: translateY(2px);
+}
+.tm-sec small {
+  font-size: 12px;
+  font-weight: normal;
+  color: #8fa0c6;
+  letter-spacing: 0;
+}
+
+/* ---------- 冠军旗帜 ---------- */
+.tm-banners {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  padding: 0 6px;
+}
+.tm-banner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transform-origin: top center;
+  animation: tmSwing 7s ease-in-out infinite;
+}
+.tm-banner:nth-child(2) { animation-delay: -2.3s; }
+.tm-banner:nth-child(3) { animation-delay: -4.6s; }
+.tm-banner:hover { animation-play-state: paused; }
+@keyframes tmSwing {
+  0%, 100% { transform: rotate(-.7deg); }
+  50%      { transform: rotate(.7deg); }
+}
+.tm-rope {
+  width: 2px;
+  height: 26px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .05), rgba(255, 255, 255, .45));
+}
+.tm-banner-body {
+  position: relative;
+  width: 100%;
+  padding: 20px 16px 30px;
+  text-align: center;
+  color: #fff;
+  background:
+    radial-gradient(160px 120px at 50% 0%, rgba(255, 255, 255, .3), transparent 70%),
+    linear-gradient(180deg, var(--c, #1d4ed8) 0%, rgba(8, 14, 30, .96) 130%);
+  border: 1px solid rgba(255, 255, 255, .16);
+  border-top: 3px solid rgba(255, 255, 255, .35);
+  border-radius: 6px 6px 0 0;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 84%, 0 100%);
+  box-shadow: 0 24px 46px rgba(0, 0, 0, .45);
+  transition: transform .25s, box-shadow .25s;
+}
+.tm-banner:hover .tm-banner-body {
+  transform: translateY(3px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, .55), 0 0 0 1px rgba(245, 197, 66, .35);
+}
+.tm-banner-rank {
+  position: absolute;
+  left: 12px; top: 10px;
+  font-size: 9.5px;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, .62);
+}
+.tm-banner-body img {
+  width: 56px; height: 56px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 50%;
+  padding: 6px;
+  margin: 4px auto 8px;
+  display: block;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .4);
+}
+.tm-banner-body b { display: block; font-size: 15px; letter-spacing: 1px; }
+.tm-banner-body em {
+  display: block;
+  font-style: normal;
+  font-size: 34px;
+  font-weight: bold;
+  line-height: 1.1;
+  color: #ffe7a3;
+  text-shadow: 0 0 22px rgba(245, 197, 66, .45);
+  margin-top: 2px;
+}
+.tm-banner-body small { font-size: 11px; color: rgba(255, 255, 255, .72); }
+
+/* ---------- 30 队星图 ---------- */
+.tm-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+.tm-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  padding: 14px 14px 13px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, .08);
+  background:
+    radial-gradient(120% 110% at 8% 0%, color-mix(in srgb, var(--c, #1d4ed8) 72%, #0a1124) 0%, transparent 72%),
+    #0b1226;
+  color: #fff;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform .22s, box-shadow .22s, border-color .22s;
+}
+.tm-tile:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, .22);
+  box-shadow: 0 18px 38px color-mix(in srgb, var(--c, #1d4ed8) 40%, transparent);
+}
+.tm-tile:active { transform: translateY(-1px); }
+.tm-tile img {
+  width: 44px; height: 44px;
+  object-fit: contain;
+  margin-bottom: 6px;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, .45));
+}
+.tm-tile-name { font-size: 15px; font-weight: bold; letter-spacing: .5px; }
+.tm-tile-en {
+  font-size: 10.5px;
+  color: rgba(255, 255, 255, .52);
+  letter-spacing: .5px;
+}
+.tm-tile-meta {
+  margin-top: 6px;
+  font-size: 11px;
+  color: rgba(255, 255, 255, .68);
+}
+.tm-tile.is-champ { border-color: rgba(245, 197, 66, .45); }
+.tm-tile.is-champ .tm-tile-meta { color: #ffe2a2; }
+.tm-tile-crown {
+  position: absolute;
+  right: 8px; top: 8px;
+  font-size: 10px;
+  color: #23160a;
+  background: linear-gradient(135deg, #ffe7a3, #f5c542);
+  border-radius: 12px;
+  padding: 1px 7px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, .35);
+}
+
+/* 逐块淡入，像星图点亮 */
+.tm-tile { animation: tmIn .5s both; }
+.tm-tile:nth-child(1) { animation-delay: .02s; }  .tm-tile:nth-child(2) { animation-delay: .04s; }
+.tm-tile:nth-child(3) { animation-delay: .06s; }  .tm-tile:nth-child(4) { animation-delay: .08s; }
+.tm-tile:nth-child(5) { animation-delay: .10s; }  .tm-tile:nth-child(6) { animation-delay: .12s; }
+.tm-tile:nth-child(7) { animation-delay: .14s; }  .tm-tile:nth-child(8) { animation-delay: .16s; }
+.tm-tile:nth-child(9) { animation-delay: .18s; }  .tm-tile:nth-child(10) { animation-delay: .20s; }
+.tm-tile:nth-child(11) { animation-delay: .22s; } .tm-tile:nth-child(12) { animation-delay: .24s; }
+.tm-tile:nth-child(13) { animation-delay: .26s; } .tm-tile:nth-child(14) { animation-delay: .28s; }
+.tm-tile:nth-child(15) { animation-delay: .30s; }
+@keyframes tmIn {
+  from { opacity: 0; transform: translateY(10px) scale(.98); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ---------- 荣誉榜表格（深色） ---------- */
+.tm-table-card {
+  margin-top: 30px;
+  padding: 20px 22px 12px;
+  border-radius: 18px;
+  background: rgba(10, 17, 36, .82);
+  border: 1px solid rgba(255, 255, 255, .07);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .4);
+  backdrop-filter: blur(4px);
+}
+.tm-table-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.tm-table-top h2 {
+  font-size: 18px;
+  color: #fff;
+  padding-left: 12px;
+  border-left: 4px solid #f5c542;
+  line-height: 1.2;
+}
+.tm-table-top p { margin-top: 5px; padding-left: 16px; font-size: 12px; color: #8fa0c6; }
+.tm-badge {
+  flex: none;
+  font-size: 11.5px;
+  color: #c3cdea;
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 20px;
+  padding: 4px 12px;
+}
+
+.tm-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13.5px;
+  margin-top: 4px;
+}
+.tm-table caption {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.tm-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: rgba(255, 255, 255, .05);
+  color: #a9b8dc;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: .5px;
+  padding: 10px 12px;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, .09);
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  transition: background-color .2s, color .2s;
+}
+.tm-table thead th:first-child { border-radius: 10px 0 0 0; }
+.tm-table thead th:last-child { border-radius: 0 10px 0 0; }
+.tm-table thead th:hover { background: rgba(245, 197, 66, .12); color: #ffe2a2; }
+.tm-table thead th.on { color: #f5c542; background: rgba(245, 197, 66, .12); }
+.tm-table thead th .arrow { font-style: normal; font-size: 10px; }
+
+.tm-table th:nth-child(1) { width: 34%; }
+.tm-table th:nth-child(2) { width: 18%; }
+.tm-table th:nth-child(3) { width: 12%; }
+.tm-table th:nth-child(4) { width: 18%; }
+.tm-table th:nth-child(5) { width: 18%; }
+
+.tm-table tbody td {
+  padding: 8px 12px;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, .055);
+  color: #c6d1ea;
+}
+.tm-table th:not(:first-child),
+.tm-table td:not(:first-child) { text-align: center; }
+.tm-table tbody tr { transition: background-color .18s; }
+.tm-table tbody tr:hover { background: rgba(245, 197, 66, .07); }
+.tm-table tbody tr.alt { background: rgba(255, 255, 255, .018); }
+
+.team-logo {
+  width: 26px; height: 26px;
+  object-fit: contain;
+  vertical-align: -7px;
+  margin-right: 9px;
+}
+.tm-table .t-name { text-align: left !important; }
+.tm-table .t-name b { color: #fff; font-size: 14px; }
+.tm-table .t-name small { color: #7f8db0; margin-left: 4px; }
+
+.t-ring {
+  display: inline-block;
+  font-size: 12px;
+  color: #ffe2a2;
+  background: rgba(245, 197, 66, .14);
+  border: 1px solid rgba(245, 197, 66, .3);
+  border-radius: 20px;
+  padding: 1px 9px;
+  white-space: nowrap;
+}
+.t-none { color: #55607d; }
+.t-count {
+  display: inline-block;
+  min-width: 22px;
+  padding: 1px 7px;
+  border-radius: 20px;
+  background: rgba(120, 170, 255, .16);
+  color: #a9c8ff;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* ---------- 球队详情 ---------- */
+.team-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 26px 0 14px;
+  padding: 18px 20px;
+  border-radius: 18px;
+  color: #fff;
+  background:
+    radial-gradient(320px 160px at 0% 0%, color-mix(in srgb, var(--c, #1d4ed8) 55%, transparent), transparent 72%),
+    linear-gradient(120deg, #0b1327, #101c3a);
+  border: 1px solid rgba(255, 255, 255, .1);
+  box-shadow: 0 22px 50px rgba(0, 0, 0, .42);
+}
+.team-head-logo {
+  width: 66px; height: 66px;
+  flex: none;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 50%;
+  padding: 7px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .4);
+}
+.team-head-info { flex: 1 1 auto; min-width: 0; }
+.team-head h3 { font-size: 22px; }
+.team-head h3 small { font-size: 12.5px; color: #9fb0d8; font-weight: normal; margin-left: 6px; }
+.team-head-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-top: 8px;
+  font-size: 12.5px;
+  color: #b7c4e4;
+}
+.team-head-back {
+  flex: none;
+  border: 1px solid rgba(245, 197, 66, .45);
+  background: transparent;
+  color: #f5c542;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 12.5px;
+  cursor: pointer;
+  transition: background-color .2s;
+}
+.team-head-back:hover { background: rgba(245, 197, 66, .14); }
+
+.tm-members { margin-bottom: 6px; }
+
+/* ---------- 王朝简史（深色卡片 + 嵌套表） ---------- */
+.tm-dynasty {
+  padding: 18px 20px 10px;
+  border-radius: 18px;
+  background: rgba(10, 17, 36, .82);
+  border: 1px solid rgba(255, 255, 255, .07);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .35);
+  margin-bottom: 26px;
+}
+.tm-dynasty .data-table { color: #c6d1ea; }
+.tm-dynasty .data-table caption { color: #f5c542; }
+.tm-dynasty .data-table th {
+  background: rgba(255, 255, 255, .05);
+  color: #a9b8dc;
+  border-color: rgba(255, 255, 255, .09);
+}
+.tm-dynasty .data-table td {
+  border-color: rgba(255, 255, 255, .06);
+  color: #c6d1ea;
+}
+.tm-dynasty .data-table .data-table {
+  background: rgba(255, 255, 255, .03);
+  border-radius: 8px;
+}
+.tm-dynasty .data-table tr:nth-child(even) { background: rgba(255, 255, 255, .02); }
+
+/* ---------- 窄屏 ---------- */
+@media (max-width: 1100px) {
+  .tm-grid { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 900px) {
+  .tm-hero { flex-direction: column; align-items: flex-start; padding: 28px 22px 24px; }
+  .tm-hero h1 { font-size: 40px; }
+  .tm-stats { width: 100%; }
+  .tm-stats div { text-align: left; padding: 0 14px; }
+  .tm-banners { grid-template-columns: 1fr; gap: 16px; }
+  .tm-grid { grid-template-columns: repeat(3, 1fr); }
+  .tm-table-card { padding: 16px 14px 8px; }
+  .tm-page::before { display: none; }
+}
+@media (max-width: 560px) {
+  .tm-grid { grid-template-columns: repeat(2, 1fr); }
+  .tm-tile img { width: 38px; height: 38px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tm-banner { animation: none; }
+  .tm-tile { animation: none; }
+}
+
+/* ============================================================
+ * 深色覆盖：全站 style.css 里有 `table.data-table{background:#fff}` 和
+ * `tr:nth-child(even) td{background:#f4f7ff}`，优先级比类选择器高，
+ * 必须用 table.tm-table 这类组合选择器才能压回深色
+ * ============================================================ */
+table.tm-table { background: transparent; }
+table.tm-table th,
+table.tm-table td { border: none; border-bottom: 1px solid rgba(255, 255, 255, .06); }
+table.tm-table tbody td { background: transparent; color: #c6d1ea; }
+table.tm-table tbody tr:nth-child(even) td { background: rgba(255, 255, 255, .022); }
+table.tm-table tbody tr:hover td { background: rgba(245, 197, 66, .08); }
+table.tm-table thead th {
+  background: rgba(255, 255, 255, .05);
+  color: #a9b8dc;
+  border-bottom: 1px solid rgba(255, 255, 255, .1);
+}
+table.tm-table thead th:hover { background: rgba(245, 197, 66, .14); color: #ffe2a2; }
+table.tm-table thead th.on { background: rgba(245, 197, 66, .14); color: #f5c542; }
+
+/* 王朝简史里的嵌套表同样压回深色 */
+.tm-dynasty table.data-table { background: transparent; }
+.tm-dynasty table.data-table th {
+  background: rgba(255, 255, 255, .06);
+  color: #a9b8dc;
+  border: 1px solid rgba(255, 255, 255, .08);
+}
+.tm-dynasty table.data-table td {
+  background: transparent;
+  color: #c6d1ea;
+  border: 1px solid rgba(255, 255, 255, .07);
+}
+.tm-dynasty table.data-table tr:nth-child(even) td { background: rgba(255, 255, 255, .025) !important; }
+.tm-dynasty table.data-table tr:hover td { background: rgba(245, 197, 66, .08) !important; }
+
+/* 王朝表格的 caption 也被全站规则上了浅蓝底，压回透明 */
+.tm-dynasty table.data-table caption {
+  background: transparent;
+  color: #f5c542;
+  border: none;
+  padding: 4px 0 10px;
+  font-size: 15px;
+}
+
+/* 队内巨星卡片也改成深色，避免黑色页面里突然一块白 */
+.tm-members .p-item {
+  background: #0e1730;
+  border: 1px solid rgba(255, 255, 255, .09);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .35);
+}
+.tm-members .p-item:hover {
+  border-color: rgba(245, 197, 66, .45);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, .5);
+}
+.tm-members .p-item img {
+  background: #f5f7fc;
+  border-color: rgba(255, 255, 255, .12);
+}
+.tm-members .p-item b { color: #fff; }
+.tm-members .p-item span,
+.tm-members .p-item small { color: #8fa0c6; }
+
+/* 窄屏：旗帜单列时不要被拉成巨幅，限制宽度保持“旗”的比例 */
+@media (max-width: 900px) {
+  .tm-banners { grid-template-columns: 1fr; justify-items: center; gap: 14px; }
+  .tm-banner { width: 100%; max-width: 300px; }
+  .tm-banner-body { padding: 16px 14px 26px; }
+  .tm-banner-body img { width: 48px; height: 48px; }
+  .tm-banner-body em { font-size: 28px; }
+}
+
+/* 真正的高亮来源：style.css 里 `.data-table tbody tr:hover{background:#fff3dd}`
+   加在 tr 上，而 td 的悬停色是半透明金色，米色会从 tr 透上来 → 整行发亮。
+   这里把 tr 的悬停背景也压成透明。 */
+.tm-dynasty table.data-table tbody tr:hover,
+.tm-dynasty table.data-table tr:hover {
+  background: transparent !important;
+}
+/* 偶数行同理，避免 tr 层的浅色再透出来 */
+.tm-dynasty table.data-table tbody tr:nth-child(even):hover {
+  background: transparent !important;
+}
+
+/* 主表格同样带 .data-table 类，tr 层也会被全局悬停米色穿透，一并压掉 */
+table.tm-table tbody tr:hover,
+table.tm-table tr:hover { background: transparent !important; }

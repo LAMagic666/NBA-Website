@@ -1,0 +1,528 @@
+/* ============================================================
+ * register.css —— 球迷注册页专属版式
+ * 和首页刻意不同：首页是「通栏英雄条 + 居中内容」，
+ * 这一页是「左侧深色信息栏 + 右侧白色表单台」的工作台布局，
+ * 下方再接一条独立的「已注册球迷查询」区。
+ * ============================================================ */
+
+/* ---------- 工作台骨架 ---------- */
+.reg-wrap { padding-top: 6px; }
+
+.reg-shell {
+  display: grid;
+  grid-template-columns: 336px minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+
+/* ---------- 左栏：深色信息栏 ---------- */
+.reg-aside {
+  position: sticky;
+  top: 18px;
+  padding: 30px 26px 26px;
+  border-radius: 18px;
+  color: #fff;
+  background: linear-gradient(165deg, #0d1b3e 0%, #16295c 58%, #1c3576 100%);
+  box-shadow: 0 20px 44px rgba(6, 13, 35, .35);
+  overflow: hidden;
+}
+.reg-aside::after {                 /* 右下角金色光晕，避免大块深色发闷 */
+  content: "";
+  position: absolute;
+  right: -110px; bottom: -120px;
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, rgba(245, 197, 66, .38), transparent 62%);
+  pointer-events: none;
+}
+.reg-kicker {
+  display: inline-block;
+  font-size: 10.5px; letter-spacing: 3px;
+  color: #f5c542;
+  border: 1px solid rgba(245, 197, 66, .42);
+  border-radius: 20px;
+  padding: 4px 12px;
+  margin-bottom: 16px;
+}
+.reg-aside h1 {
+  font-size: 34px;
+  line-height: 1.28;
+  letter-spacing: 1px;
+}.reg-aside h1 em {
+  font-style: normal;
+  background: linear-gradient(180deg, #fff3cf 0%, #f5c542 55%, #b96f00 100%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  color: transparent;
+}
+.reg-lede {
+  margin-top: 14px;
+  font-size: 13.5px;
+  line-height: 1.95;
+  color: #c3cdea;
+}
+
+/* 三步流程 */
+.reg-steps {
+  list-style: none;
+  margin: 22px 0 0;
+  padding: 16px 0 0;
+  border-top: 1px solid rgba(255, 255, 255, .12);
+}
+.reg-steps li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: #dbe4fb;
+  padding: 7px 0;
+}
+.reg-steps li span {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: bold;
+  color: #23160a;
+  background: linear-gradient(145deg, #ffe9a8, #f5c542);
+}
+
+/* 底部三个数字 */
+.reg-stat-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, .12);
+}
+.reg-stat-row b {
+  display: block;
+  font-size: 22px;
+  color: #f5c542;
+  line-height: 1.2;
+}
+.reg-stat-row span { font-size: 11.5px; color: #aeb9dd; }
+
+.reg-note {
+  margin-top: 18px;
+  font-size: 11.5px;
+  line-height: 1.8;
+  color: #8f9cc2;
+}
+
+/* 左栏补一块说明，填满表单高度、也和左侧形成阅读节奏 */
+.reg-tips {
+  margin-top: 20px;
+  padding: 14px 14px 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(255, 255, 255, .1);
+}
+.reg-tips b {
+  display: block;
+  font-size: 12.5px;
+  color: #f5c542;
+  margin-bottom: 8px;
+}
+.reg-tips ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.reg-tips li {
+  position: relative;
+  padding-left: 14px;
+  font-size: 12px;
+  line-height: 1.95;
+  color: #b9c4e4;
+}
+.reg-tips li::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 9px;
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: rgba(245, 197, 66, .8);
+}
+
+/* ---------- 右栏：表单台 ---------- */
+.reg-form {
+  background: #fff;
+  border-radius: 18px;
+  padding: 24px 26px 18px;
+  box-shadow: 0 16px 40px rgba(6, 13, 35, .12);
+}
+
+.reg-form fieldset {
+  border: 1px solid #e6ecf8;
+  border-radius: 14px;
+  padding: 22px 22px 14px;
+  margin: 0 0 18px;
+  background: #fff;
+}
+.reg-form legend {
+  font-size: 12.5px;
+  font-weight: bold;
+  color: #1d3f8f;
+  padding: 4px 12px;
+  border: 1px solid #d8e3fa;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #f2f6ff, #e6eeff);
+}
+
+.reg-form .form-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  margin: 12px 0;
+}
+.reg-form .form-row label.head {
+  flex: 0 0 96px;
+  width: 96px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #5a6884;
+  text-align: right;
+}
+
+.reg-form .form-row input[type="text"],
+.reg-form .form-row input[type="password"],
+.reg-form .form-row input[type="email"],
+.reg-form .form-row input[type="number"],
+.reg-form .form-row input[type="date"],
+.reg-form .form-row select {
+  width: 260px;
+  max-width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #d5def2;
+  border-radius: 9px;
+  font-size: 14px;
+  color: #1f2a44;
+  background: #fbfcff;
+  transition: border-color .2s, box-shadow .2s, background-color .2s;
+}
+.reg-form .form-row textarea {
+  width: 100%;
+  max-width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #d5def2;
+  border-radius: 9px;
+  font-size: 14px;
+  line-height: 1.8;
+  background: #fbfcff;
+  transition: border-color .2s, box-shadow .2s;
+}
+.reg-form .form-row input:focus,
+.reg-form .form-row select:focus,
+.reg-form .form-row textarea:focus {
+  background: #fff;
+  border-color: #f5a623;
+  box-shadow: 0 0 0 3px rgba(245, 166, 35, .18);
+  outline: none;
+}
+
+/* 按 “性别 / 生日 / 球龄” 这类同一行多控件的间距 */
+.reg-form .form-row > label:not(.head) { font-size: 13.5px; color: #5a6884; }
+
+/* 头像预览 */
+/* 头像预览：选图后出现在文件框右侧，点图可看大图 */
+.ava-preview {
+  display: none;
+  align-items: center;
+  gap: 12px;
+}
+.ava-preview.on { display: inline-flex; }
+.avatar-preview {
+  width: 96px; height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #f5a623;
+  background: #fff;
+  box-shadow: 0 10px 22px rgba(13, 27, 62, .22);
+  cursor: zoom-in;
+  transition: transform .22s, box-shadow .22s, border-color .22s;
+}
+.avatar-preview:hover {
+  transform: scale(1.05);
+  border-color: #d94f04;
+  box-shadow: 0 14px 28px rgba(217, 79, 4, .28);
+}
+.ava-meta {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #7b87a0;
+  max-width: 190px;
+}
+.ava-meta b { color: #0d1b3e; font-weight: 600; display: block; }
+
+/* 提交区 */
+.reg-submit {
+  justify-content: center;
+  gap: 12px;
+  padding: 4px 0 10px;
+  border-top: 1px dashed #e2e9f6;
+  margin-top: 18px !important;
+  padding-top: 18px;
+}
+.reg-submit input.btn {
+  padding: 11px 30px;
+  border-radius: 24px;
+  font-size: 14.5px;
+  border: none;
+  cursor: pointer;
+  transition: transform .2s, box-shadow .2s, background-color .2s;
+}
+.reg-submit input[type="submit"] {
+  background: linear-gradient(135deg, #f5a623, #d94f04);
+  color: #fff;
+  box-shadow: 0 10px 22px rgba(217, 79, 4, .28);
+}
+.reg-submit input[type="submit"]:hover { transform: translateY(-2px); box-shadow: 0 14px 26px rgba(217, 79, 4, .34); }
+.reg-submit input[type="reset"] {
+  background: #eef2fa; color: #33507f;
+}
+.reg-submit input[type="reset"]:hover { background: #e1e8f6; }
+.reg-submit input[type="button"] {
+  background: #0d1b3e; color: #fff;
+}
+.reg-submit input[type="button"]:hover { background: #1b3573; }
+
+/* ---------- 已注册球迷查询 ---------- */
+.reg-lookup {
+  margin-top: 26px;
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px 24px 20px;
+  box-shadow: 0 16px 40px rgba(6, 13, 35, .12);
+}
+.reg-lookup-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.reg-lookup-head h2 {
+  font-size: 19px;
+  color: #0d1b3e;
+  letter-spacing: .5px;
+  padding-left: 12px;
+  border-left: 4px solid #f5a623;
+  line-height: 1.2;
+}
+.reg-lookup-head small {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: normal;
+  color: #8a94ab;
+  letter-spacing: 0;
+}
+.fan-tools {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+#fanSearch {
+  flex: 1 1 320px;
+  min-width: 220px;
+  padding: 9px 13px;
+  border: 1px solid #d5def2;
+  border-radius: 9px;
+  font-size: 13.5px;
+  background: #fbfcff;
+  outline: none;
+  transition: border-color .2s, box-shadow .2s;
+}
+#fanSearch:focus { border-color: #f5a623; box-shadow: 0 0 0 3px rgba(245,166,35,.18); background:#fff; }
+.fan-count { font-size: 12.5px; color: #8a94ab; white-space: nowrap; }
+
+.fan-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.fan-card {
+  display: flex;
+  gap: 12px;
+  padding: 13px 14px;
+  border: 1px solid #e8edf7;
+  border-radius: 12px;
+  background: #fbfcff;
+  transition: box-shadow .2s, border-color .2s, transform .2s;
+}
+.fan-card:hover {
+  border-color: #cfdcf3;
+  box-shadow: 0 10px 24px rgba(13, 27, 62, .09);
+  transform: translateY(-1px);
+}
+.fan-avatar {
+  flex: none;
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #f5a623;
+  background: #eceff5;
+}
+img.fan-avatar { cursor: zoom-in; }
+.fan-ava-txt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+  border-color: rgba(13, 27, 62, .12);
+}
+.fan-main { flex: 1 1 auto; min-width: 0; }
+.fan-name { font-size: 14.5px; font-weight: bold; color: #0d1b3e; }
+.fan-id { margin-left: 8px; font-size: 11px; font-weight: normal; color: #9aa4bb; }
+.fan-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-top: 5px;
+  font-size: 12px;
+  color: #5a6884;
+}
+.fan-swatch {
+  display: inline-block;
+  width: 11px; height: 11px;
+  border-radius: 3px;
+  vertical-align: -1px;
+  margin-right: 3px;
+}
+.fan-intro {
+  margin-top: 6px;
+  font-size: 12.5px;
+  color: #7b87a0;
+  line-height: 1.7;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.fan-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed #e6ecf8;
+  font-size: 11.5px;
+  color: #93a0ba;
+}
+.fan-time { margin-left: auto; }
+.fan-del {
+  border: none;
+  background: none;
+  padding: 0;
+  font-size: 11.5px;
+  color: #c0392b;
+  cursor: pointer;
+}
+.fan-del:hover { text-decoration: underline; }
+.fan-empty {
+  grid-column: 1 / -1;
+  padding: 18px 4px;
+  font-size: 13px;
+  color: #8a94ab;
+}
+
+/* ---------- 弹层（公约 / 头像大图） ---------- */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 22px;
+  background: rgba(6, 13, 35, .58);
+  backdrop-filter: blur(2px);
+}
+.modal[hidden] { display: none; }
+.modal-box {
+  position: relative;
+  width: min(560px, 100%);
+  max-height: 84vh;
+  overflow: auto;
+  padding: 26px 26px 20px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, .42);
+}
+.modal-x {
+  position: absolute;
+  right: 12px; top: 8px;
+  width: 30px; height: 30px;
+  border: none;
+  border-radius: 50%;
+  background: #f1f4fb;
+  color: #5a6884;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+.modal-x:hover { background: #e3e9f6; color: #0d1b3e; }
+.modal-body h3 { font-size: 20px; color: #0d1b3e; margin-bottom: 4px; }
+.modal-sub { font-size: 12px; color: #8a94ab; margin-bottom: 14px; }
+.modal-body ol { padding-left: 20px; color: #47536b; font-size: 14px; line-height: 2; }
+.modal-body ol li { margin-bottom: 6px; }
+.modal-tail {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed #e2e9f6;
+  font-size: 12.5px;
+  color: #8a94ab;
+}
+.zoom-img { display: block; max-width: 100%; max-height: 64vh; margin: 6px auto 0; border-radius: 12px; }
+body.modal-open { overflow: hidden; }
+
+/* ---------- 窄屏 ---------- */
+@media (max-width: 1000px) {
+  .reg-shell { grid-template-columns: 1fr; }
+  .reg-aside { position: static; }
+  .reg-aside h1 { font-size: 28px; }
+  .reg-steps { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  .fan-list { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .reg-form { padding: 18px 16px 12px; }
+  .reg-form .form-row label.head {
+    flex: 1 1 100%;
+    width: auto;
+    text-align: left;
+  }
+  .reg-form .form-row input[type="text"],
+  .reg-form .form-row input[type="password"],
+  .reg-form .form-row input[type="email"],
+  .reg-form .form-row select { width: 100%; }
+  .reg-lookup { padding: 18px 16px; }
+}
+
+/* ---------- 必填项标注 ---------- */
+.req {
+  color: #d9342b;
+  font-style: normal;
+  font-weight: 700;
+  margin: 0 1px;
+}
+.reg-req-note {
+  margin: -4px 0 14px;
+  font-size: 12.5px;
+  color: #7b87a0;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.reg-req-note .req { margin: 0 1px 0 0; font-size: 13px; }

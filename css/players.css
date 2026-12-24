@@ -1,0 +1,315 @@
+/* ============================================================
+ * players.css —— 球员查询页「传奇档案库」
+ * 视觉：深色档案库 + 奥布莱恩杯嵌入页头背景 + 奶油色档案卡
+ * 与其他页区分：不是瓷砖（球队页），不是通栏英雄（首页），
+ * 而是「深色库房 + 抽屉式档案卡」。
+ * ============================================================ */
+
+body.pl-page {
+  background: radial-gradient(1200px 600px at 50% -10%, #16234a 0%, #0b1226 55%, #070d1c 100%);
+  background-attachment: fixed;
+}
+
+.pl-wrap { position: relative; }
+
+/* ---------- 页头：奖杯嵌入背景 ---------- */
+.pl-hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  padding: 38px 36px 34px;
+  min-height: 268px;
+  background:
+    radial-gradient(520px 300px at 78% 30%, rgba(245, 172, 45, .18), transparent 68%),
+    linear-gradient(120deg, #0a1226 0%, #0e1a35 55%, #0a1226 100%);
+  border: 1px solid rgba(255, 255, 255, .07);
+  box-shadow: 0 26px 60px rgba(0, 0, 0, .45);
+}
+.pl-hero-text { position: relative; z-index: 2; max-width: 560px; }
+
+/* 奖杯：贴在右侧，低透明度 + 底部渐隐，像"嵌进背景里" */
+.pl-hero-trophy {
+  position: absolute;
+  right: 96px;
+  top: 0;
+  height: 280px;
+  opacity: .66;
+  z-index: 1;
+  pointer-events: none;
+  filter: blur(.4px) drop-shadow(0 20px 46px rgba(245, 160, 30, .25));
+  -webkit-mask-image: linear-gradient(180deg, #000 62%, transparent 100%);
+          mask-image: linear-gradient(180deg, #000 62%, transparent 100%);
+}
+.pl-hero-trophy::before {
+  content: "";
+  position: absolute;
+  left: 50%; top: 42%;
+  width: 320px; height: 320px;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, rgba(245, 175, 45, .30), transparent 62%);
+  pointer-events: none;
+}
+.pl-hero-trophy img {
+  height: 100%;
+  width: auto;
+  transform: rotate(-3deg);
+  filter: saturate(1.05) brightness(1.05);
+}
+
+.pl-kicker {
+  display: inline-block;
+  font-size: 10.5px;
+  letter-spacing: 3px;
+  color: #f5c542;
+  border: 1px solid rgba(245, 197, 66, .38);
+  border-radius: 20px;
+  padding: 4px 12px;
+  margin-bottom: 14px;
+}
+.pl-hero h1 {
+  font-size: 46px;
+  line-height: 1.1;
+  letter-spacing: 3px;
+  color: #fff;
+  text-shadow: 0 16px 40px rgba(0, 0, 0, .5);
+}
+.pl-hero h1 em {
+  font-style: normal;
+  background: linear-gradient(180deg, #fff6d8 0%, #f5c542 54%, #c07a00 100%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  color: transparent;
+}
+.pl-sub {
+  margin-top: 12px;
+  font-size: 13.5px;
+  line-height: 1.9;
+  color: #9fb0d8;
+}
+.pl-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.pl-chips span {
+  font-size: 11.5px;
+  color: #c9d5f2;
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 20px;
+  padding: 4px 12px;
+}
+
+/* ---------- 查询条 ---------- */
+.pl-filter {
+  margin: 18px 0 16px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: rgba(12, 20, 40, .82);
+  border: 1px solid rgba(255, 255, 255, .08);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, .35);
+  backdrop-filter: blur(4px);
+}
+.pl-page #searchForm { gap: 8px; }
+.pl-page #searchForm label { color: #93a3c9; font-size: 13px; }
+.pl-page #kw {
+  width: 280px;
+  padding: 9px 12px;
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 9px;
+  background: #0a142b;
+  color: #e8eeff;
+  outline: none;
+  transition: border-color .2s, box-shadow .2s;
+}
+.pl-page #kw::placeholder { color: #5d6b8f; }
+.pl-page #kw:focus { border-color: rgba(245, 197, 66, .6); box-shadow: 0 0 0 3px rgba(245, 197, 66, .12); }
+.pl-page #searchForm .btn {
+  padding: 9px 22px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #f5a623, #d94f04);
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(217, 79, 4, .25);
+}
+.pl-page #searchForm .btn:hover { transform: translateY(-1px); color: #fff; }
+.pl-page #searchForm .btn-w {
+  background: rgba(255, 255, 255, .08);
+  color: #c9d5f2;
+  border: 1px solid rgba(255, 255, 255, .14);
+  box-shadow: none;
+}
+.pl-page #searchForm .btn-w:hover { background: rgba(255, 255, 255, .14); color: #fff; }
+
+/* 自定义下拉（js/select-ui.js 生成）在深色页里的样式 */
+body.pl-page .sel-view {
+  background: #0a142b;
+  border-color: rgba(255, 255, 255, .12);
+  color: #dbe4fb;
+}
+body.pl-page .sel-wrap.on .sel-view,
+body.pl-page .sel-view:hover {
+  border-color: rgba(245, 197, 66, .55);
+  box-shadow: 0 0 0 3px rgba(245, 197, 66, .1);
+}
+body.pl-page .sel-menu {
+  background: #0d1730;
+  border-color: rgba(255, 255, 255, .12);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, .55);
+}
+body.pl-page .sel-opt { color: #cfd9f2; }
+body.pl-page .sel-opt:hover { background: rgba(245, 197, 66, .12); }
+body.pl-page .sel-opt.on { background: rgba(245, 197, 66, .14); color: #f5c542; }
+
+/* 搜索建议面板 */
+body.pl-page .sug {
+  background: #0d1730;
+  border-color: rgba(255, 255, 255, .12);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, .6);
+}
+body.pl-page .sug-item:hover { background: rgba(245, 197, 66, .12); }
+body.pl-page .sug-main b { color: #fff; }
+body.pl-page .sug-main i,
+body.pl-page .sug-meta { color: #7f8db0; }
+
+.pl-page .tip { color: #93a3c9; }
+.pl-page .tip .hl { color: #f5c542; }
+
+/* ---------- 档案卡网格 ---------- */
+.pl-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.pl-card {
+  position: relative;
+  margin: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #101c36 0%, #0b1428 100%);
+  border: 1px solid rgba(255, 255, 255, .08);
+  cursor: pointer;
+  transition: transform .26s, box-shadow .26s, border-color .26s;
+}
+.pl-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(245, 197, 66, .55);
+  box-shadow: 0 22px 44px rgba(0, 0, 0, .55), 0 0 0 1px rgba(245, 197, 66, .25);
+}
+
+/* 照片窗：做成一张"档案照"，白底照片用 multiply 融进奶油色纸面 */
+.pl-card-photo {
+  position: relative;
+  height: 168px;
+  background:
+    radial-gradient(120% 90% at 50% 0%, #fdfaf1 0%, #efe5cf 100%);
+  overflow: hidden;
+  border-bottom: 1px solid rgba(245, 197, 66, .25);
+}
+.pl-card-photo img {
+  width: 100%; height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  mix-blend-mode: multiply;      /* 关键：白色背景融进纸色，不再是一块白 */
+  transition: transform .35s;
+}
+.pl-card:hover .pl-card-photo img { transform: scale(1.04); }
+
+.pl-card-era {
+  position: absolute;
+  left: 8px; top: 8px;
+  font-size: 9.5px;
+  letter-spacing: .5px;
+  color: #7a5a12;
+  background: rgba(255, 255, 255, .72);
+  border: 1px solid rgba(180, 130, 20, .3);
+  border-radius: 10px;
+  padding: 1px 7px;
+}
+
+.pl-card-body { padding: 10px 12px 12px; }
+.pl-name {
+  display: block;
+  font-size: 14.5px;
+  color: #fff;
+  letter-spacing: .3px;
+  line-height: 1.35;
+}
+.pl-en {
+  display: block;
+  font-style: normal;
+  font-size: 10.5px;
+  color: #7f8db0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.pl-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 11px;
+}
+.pl-pos {
+  color: #f5c542;
+  border: 1px solid rgba(245, 197, 66, .35);
+  border-radius: 20px;
+  padding: 1px 8px;
+  white-space: nowrap;
+}
+.pl-pts { color: #9fb0d8; }
+
+/* 卡片悬浮时的金色扫光 */
+.pl-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, transparent 40%, rgba(255, 255, 255, .12) 50%, transparent 60%);
+  transform: translateX(-120%);
+  transition: transform .6s;
+  pointer-events: none;
+}
+.pl-card:hover::after { transform: translateX(120%); }
+
+/* ---------- 详情：像从库里抽出一份白色档案 ---------- */
+.pl-page #detail {
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px 24px 26px;
+  margin-top: 20px;
+  box-shadow: 0 28px 60px rgba(0, 0, 0, .5);
+}
+
+/* ---------- 窄屏 ---------- */
+@media (max-width: 1100px) {
+  .pl-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .pl-hero-trophy { right: -10px; opacity: .4; }
+}
+@media (max-width: 900px) {
+  .pl-hero { padding: 28px 22px; }
+  .pl-hero h1 { font-size: 36px; }
+  .pl-hero-trophy { height: 250px; top: -20px; right: -30px; opacity: .32; }
+  .pl-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .pl-page #kw { width: 100%; }
+}
+@media (max-width: 560px) {
+  .pl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pl-card-photo { height: 140px; }
+}
+
+/* 搜索框白边：style.css 里 #searchForm input[type="text"] 带 ID，
+   优先级高于 .pl-page #kw，浅色边框 #c9d4ea 会赢。用同结构选择器压掉。 */
+body.pl-page #searchForm #kw {
+  width: 300px;
+  border: 1px solid rgba(255, 255, 255, .12);   /* 与旁边下拉统一，不再是刺眼的白边 */
+  background: #0a142b;
+  box-shadow: none;
+}
+body.pl-page #searchForm #kw:focus {
+  border-color: rgba(245, 197, 66, .55);
+  box-shadow: 0 0 0 3px rgba(245, 197, 66, .1);
+}

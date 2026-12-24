@@ -1,0 +1,535 @@
+/* ============================================================
+ * compare.css —— 球员对比页样式
+ * 只在 compare.html 引入，不干扰其它页面
+ * 配色：A 方 蓝(#1d4ed8) / B 方 金(#f5a623)，底色沿用全站深蓝
+ * ============================================================ */
+
+/* ---------- 顶部横幅 ---------- */
+.cmp-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(760px 300px at 78% 10%, rgba(245,166,35,.22) 0%, transparent 62%),
+    radial-gradient(620px 320px at 12% 92%, rgba(29,78,216,.30) 0%, transparent 60%),
+    linear-gradient(130deg, #101a3f 0%, #1b2757 52%, #2e1440 100%);
+  border-bottom: 5px solid #f5a623;
+  padding: 40px 0 44px;
+}
+.cmp-hero::after {
+  content: "VS";
+  position: absolute;
+  right: 4%;
+  top: 50%;
+  transform: translateY(-50%) rotate(-8deg);
+  font-size: 168px;
+  font-weight: 900;
+  letter-spacing: 10px;
+  color: rgba(255,255,255,.05);
+  pointer-events: none;
+}
+.cmp-hero-inner {
+  position: relative;
+  width: 1100px;
+  margin: 0 auto;
+}
+.cmp-kicker {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 5px;
+  color: #f5c542;
+  border: 1px solid rgba(245,197,66,.5);
+  border-radius: 20px;
+  padding: 3px 14px;
+  margin-bottom: 12px;
+}
+.cmp-hero h1 {
+  font-size: 40px;
+  line-height: 1.2;
+  color: #fff;
+  letter-spacing: 3px;
+  text-shadow: 0 6px 22px rgba(0,0,0,.45);
+}
+.cmp-sub {
+  margin-top: 10px;
+  font-size: 15px;
+  color: #c9d4f0;
+  max-width: 620px;
+}
+
+/* ---------- 页面容器 ---------- */
+.cmp-wrap { padding-top: 6px; }
+
+/* ============================================================
+ * 选择区：两张球员卡 + 中间 VS
+ * ============================================================ */
+.cmp-picker {
+  display: grid;
+  grid-template-columns: 1fr 96px 1fr;
+  align-items: stretch;
+  margin: 24px 0 8px;
+}
+
+.cmp-slot { position: relative; }
+
+.slot-card {
+  position: relative;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  height: 100%;
+  padding: 18px;
+  border-radius: 18px;
+  background: #fff;
+  border: 2px solid transparent;
+  box-shadow: 0 16px 36px rgba(3, 8, 22, .38);
+  transition: transform .3s, box-shadow .3s, border-color .3s;
+  overflow: hidden;
+}
+.slot-card::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 6px;
+  background: #cbd5e1;
+}
+.side-a .slot-card::before { background: #1d4ed8; }
+.side-b .slot-card::before { background: #f5a623; }
+.side-a .slot-card:hover { border-color: rgba(29,78,216,.45); transform: translateY(-3px); }
+.side-b .slot-card:hover { border-color: rgba(245,166,35,.6); transform: translateY(-3px); }
+
+.slot-photo-wrap {
+  flex: 0 0 118px;
+  width: 118px; height: 148px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #f7f9ff, #e3e9f6);
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+  border: 3px solid #e8edf7;
+  transition: border-color .3s;
+}
+.side-a .slot-photo-wrap { border-color: rgba(29,78,216,.35); }
+.side-b .slot-photo-wrap { border-color: rgba(245,166,35,.55); }
+.slot-photo {
+  width: 100%; height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.slot-info { flex: 1 1 auto; min-width: 0; }
+.slot-name {
+  font-size: 21px;
+  line-height: 1.35;
+  color: #0d1b3e;
+  letter-spacing: .5px;
+  margin-bottom: 2px;
+  word-break: break-word;
+}
+.slot-en {
+  font-size: 12.5px;
+  font-style: italic;
+  color: #8a94ab;
+  letter-spacing: .3px;
+  margin-bottom: 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.slot-meta {
+  font-size: 12.5px;
+  color: #47536b;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+.slot-change {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: bold;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  background: #f2f5fc;
+  color: #1d4ed8;
+  border: 1px solid #cfdbf5;
+  transition: all .25s;
+}
+.side-b .slot-change { background: #fff8ec; color: #b3541e; border-color: #f2dcb4; }
+.slot-change:hover { background: #1d4ed8; color: #fff; border-color: #1d4ed8; }
+.side-b .slot-change:hover { background: #f5a623; color: #23160a; border-color: #f5a623; }
+
+/* ---------- 下拉选择面板 ---------- */
+.slot-menu {
+  position: absolute;
+  left: 0; right: 0;
+  top: calc(100% + 8px);
+  z-index: 60;
+  background: #fff;
+  border: 1px solid #dde3ef;
+  border-radius: 14px;
+  box-shadow: 0 24px 50px rgba(3, 8, 22, .45);
+  padding: 10px;
+  animation: menuDrop .22s ease-out;
+}
+@keyframes menuDrop {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.slot-search-wrap { padding: 2px 2px 8px; }
+.slot-search {
+  width: 100%;
+  font: inherit;
+  font-size: 13.5px;
+  padding: 8px 12px;
+  border: 1px solid #cfdbf5;
+  border-radius: 9px;
+  outline: none;
+  background: #f7f9ff;
+  transition: border-color .25s, box-shadow .25s;
+}
+.slot-search:focus {
+  border-color: #1d4ed8;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(29,78,216,.12);
+}
+.slot-list {
+  list-style: none;
+  max-height: 336px;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+.slot-list::-webkit-scrollbar { width: 8px; }
+.slot-list::-webkit-scrollbar-thumb { background: #d5dded; border-radius: 4px; }
+.slot-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 8px;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: background .18s;
+}
+.slot-list li:hover,
+.slot-list li.on { background: #eef3ff; }
+.slot-list li.on { box-shadow: inset 0 0 0 1px #c3d4fa; }
+.slot-list img {
+  width: 38px; height: 46px;
+  object-fit: contain;
+  background: #eceff5;
+  border-radius: 6px;
+  flex: 0 0 auto;
+}
+.slot-list .li-txt { min-width: 0; flex: 1 1 auto; }
+.slot-list .li-txt b {
+  display: block;
+  font-size: 13.5px;
+  color: #0d1b3e;
+  line-height: 1.5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.slot-list .li-txt span {
+  display: block;
+  font-size: 11.5px;
+  color: #8a94ab;
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.slot-list .li-pos {
+  flex: 0 0 auto;
+  font-size: 11px;
+  color: #1d4ed8;
+  background: #eef3ff;
+  border-radius: 4px;
+  padding: 2px 6px;
+}
+.slot-empty {
+  padding: 18px 8px;
+  text-align: center;
+  color: #8a94ab;
+  font-size: 13px;
+}
+
+/* ---------- 中间 VS 列 ---------- */
+.cmp-vs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 8px;
+}
+.vs-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px; height: 58px;
+  border-radius: 50%;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: #23160a;
+  background: linear-gradient(135deg, #ffd569, #f5a623 60%, #e08a12);
+  box-shadow: 0 10px 24px rgba(245,166,35,.45), inset 0 1px 0 rgba(255,255,255,.6);
+  transform: rotate(-6deg);
+  transition: transform .35s;
+}
+.cmp-picker:hover .vs-badge { transform: rotate(6deg) scale(1.06); }
+.cmp-icon-btn {
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+  color: #e8ecf8;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.28);
+  transition: all .25s;
+}
+.cmp-icon-btn:hover {
+  background: rgba(245,166,35,.9);
+  color: #23160a;
+  border-color: transparent;
+  transform: translateY(-2px);
+}
+
+/* ============================================================
+ * 对比结果区
+ * ============================================================ */
+.cmp-panel {
+  background: #fff;
+  border-radius: 16px;
+  padding: 22px 24px 24px;
+  margin-bottom: 22px;
+  box-shadow: 0 14px 34px rgba(3,8,22,.30);
+  animation: cmpIn .45s ease-out both;
+}
+@keyframes cmpIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.cmp-panel-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #eef1f8;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+.cmp-panel-head h3 {
+  font-size: 17px;
+  color: #0d1b3e;
+  letter-spacing: 1px;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+.cmp-panel-head .hint {
+  font-size: 12.5px;
+  color: #8a94ab;
+}
+
+/* ---------- 结论条 ---------- */
+.cmp-verdict {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  border-radius: 14px;
+  margin-bottom: 22px;
+  color: #e8eefc;
+  background: linear-gradient(115deg, #14204a 0%, #1d2a5c 55%, #2e1a44 100%);
+  border-left: 6px solid #f5a623;
+  box-shadow: 0 12px 30px rgba(3,8,22,.35);
+  animation: cmpIn .45s ease-out both;
+}
+.cmp-verdict .vd-icon {
+  flex: 0 0 auto;
+  font-size: 22px;
+  line-height: 1;
+}
+.cmp-verdict p { font-size: 14px; line-height: 1.85; text-wrap: balance; }
+.cmp-verdict .vd-name { color: #f5c542; font-weight: bold; }
+.cmp-verdict .vd-a { color: #8fb3ff; }
+.cmp-verdict .vd-b { color: #f5c542; }
+.cmp-verdict .vd-sub {
+  display: block;
+  font-size: 12.5px;
+  color: #9fb0d8;
+  margin-top: 2px;
+}
+
+/* ---------- 双向对比条 ---------- */
+.duel-scale {
+  display: grid;
+  grid-template-columns: 1fr 128px 1fr;
+  align-items: center;
+  font-size: 12px;
+  color: #8a94ab;
+  padding-bottom: 8px;
+  margin-bottom: 4px;
+  border-bottom: 1px dashed #e8edf7;
+}
+.duel-scale .sc-a { text-align: left; }
+.duel-scale .sc-b { text-align: right; }
+.duel-scale .sc-c { text-align: center; letter-spacing: 2px; }
+
+.duel {
+  display: grid;
+  grid-template-columns: 1fr 128px 1fr;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 0;
+}
+.duel + .duel { border-top: 1px dotted #f0f3fa; }
+.duel-side { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.duel-side.a { flex-direction: row; }
+.duel-side.b { flex-direction: row-reverse; }
+.duel-side b {
+  flex: 0 0 66px;
+  font-size: 15px;
+  font-weight: bold;
+  color: #9aa4b8;
+  font-variant-numeric: tabular-nums;
+  transition: color .3s;
+}
+.duel-side.a b { text-align: left; }
+.duel-side.b b { text-align: right; }
+.duel-side b.win { color: #0d1b3e; }
+
+.duel-bar {
+  flex: 1 1 auto;
+  display: flex;
+  height: 11px;
+  border-radius: 6px;
+  background: #f0f3f9;
+  overflow: hidden;
+}
+.duel-side.a .duel-bar { justify-content: flex-end; }
+.duel-side.b .duel-bar { justify-content: flex-start; }
+.duel-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 6px;
+  background: #b8c4dd;
+  transition: width .8s cubic-bezier(.2,.8,.3,1), background .3s;
+}
+.duel-side.a .duel-bar i.win { background: linear-gradient(90deg, #3b82f6, #1d4ed8); }
+.duel-side.b .duel-bar i.win { background: linear-gradient(90deg, #f5a623, #ffc85c); }
+
+.duel-label {
+  text-align: center;
+  font-size: 12.5px;
+  color: #47536b;
+  letter-spacing: .5px;
+  white-space: nowrap;
+}
+
+/* ---------- 折线图 ---------- */
+.cmp-legend {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: #47536b;
+}
+.cmp-legend span { display: inline-flex; align-items: center; gap: 7px; }
+.cmp-legend i {
+  width: 22px; height: 4px; border-radius: 2px; display: inline-block;
+}
+.cmp-chart { display: block; width: 100%; height: auto; }
+.cmp-overlap-tag {
+  display: inline-block;
+  font-size: 12px;
+  color: #8a5a00;
+  background: #fff3d6;
+  border: 1px solid #f0d9a8;
+  border-radius: 20px;
+  padding: 2px 10px;
+  margin-left: 6px;
+}
+
+/* ---------- 累计对照表 ---------- */
+.cmp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+.cmp-table th {
+  background: #0d1b3e;
+  color: #fff;
+  font-weight: bold;
+  padding: 9px 10px;
+  white-space: nowrap;
+}
+.cmp-table th.th-a { background: #1d4ed8; border-radius: 8px 0 0 0; }
+.cmp-table th.th-b { background: #c47a00; border-radius: 0 8px 0 0; }
+.cmp-table th.th-m { background: #14204a; }
+.cmp-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #eef1f8;
+  text-align: center;
+  color: #47536b;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.cmp-table td.val { font-size: 15px; font-weight: bold; color: #0d1b3e; }
+.cmp-table td.val.muted { color: #b3bccd; font-weight: normal; }
+.cmp-table tr:hover td { background: #f7faff; }
+
+/* ---------- 空状态 ---------- */
+.cmp-empty {
+  background: rgba(255,255,255,.06);
+  border: 1px dashed rgba(255,255,255,.28);
+  border-radius: 16px;
+  padding: 46px 20px;
+  text-align: center;
+  color: #c3cdea;
+}
+.cmp-empty b { display: block; font-size: 18px; color: #fff; margin-bottom: 8px; }
+.cmp-empty span { font-size: 13.5px; }
+
+/* ============================================================
+ * 响应式
+ * ============================================================ */
+@media screen and (max-width: 1160px) {
+  .cmp-hero-inner { width: 94%; }
+}
+@media screen and (max-width: 900px) {
+  .cmp-hero h1 { font-size: 32px; }
+  .cmp-hero::after { font-size: 110px; right: 2%; }
+  .cmp-picker { grid-template-columns: 1fr; gap: 10px; }
+  .cmp-vs {
+    flex-direction: row;
+    padding: 2px 0;
+    justify-content: center;
+    gap: 12px;
+  }
+  .vs-badge { width: 46px; height: 46px; font-size: 16px; }
+  .slot-photo-wrap { flex-basis: 96px; width: 96px; height: 122px; }
+  .slot-name { font-size: 18px; }
+  .duel { grid-template-columns: 1fr 92px 1fr; gap: 8px; }
+  .duel-scale { grid-template-columns: 1fr 92px 1fr; }
+  .duel-side b { flex-basis: 52px; font-size: 13.5px; }
+  .duel-label { font-size: 11.5px; }
+  .cmp-verdict { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .cmp-panel { padding: 18px 14px 20px; }
+  .cmp-table { font-size: 12.5px; }
+  .cmp-table td, .cmp-table th { padding: 8px 6px; }
+}
+
+@media screen and (max-width: 560px) {
+  .slot-card { padding: 14px; gap: 12px; }
+  .slot-photo-wrap { flex-basis: 84px; width: 84px; height: 106px; }
+  .duel { grid-template-columns: 1fr 74px 1fr; }
+  .duel-scale { grid-template-columns: 1fr 74px 1fr; }
+  .duel-side b { flex-basis: 44px; font-size: 12.5px; }
+  .duel-label { font-size: 11px; letter-spacing: 0; }
+}

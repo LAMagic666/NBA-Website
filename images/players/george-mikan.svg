@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240">
+  <rect width="200" height="240" fill="#f4f4f4"/>
+  <circle cx="100" cy="52" r="30" fill="#d9a066"/>
+  <path d="M78 40 Q100 18 122 40 L122 34 Q100 12 78 34 Z" fill="#3d2b1f"/>
+  <path d="M55 100 Q100 80 145 100 L155 220 L45 220 Z" fill="#5A76A8" stroke="#ffffff" stroke-width="3"/>
+  <path d="M55 100 L70 92 L70 220 L45 220 Z" fill="#5A76A8" opacity="0.85"/>
+  <path d="M145 100 L130 92 L130 220 L155 220 Z" fill="#5A76A8" opacity="0.85"/>
+  <text x="100" y="150" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">MPLS</text>
+  <text x="100" y="200" font-family="Arial" font-size="48" font-weight="bold" fill="#f9b01e" text-anchor="middle">99</text>
+</svg>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>球迷注册 - NBA Legendary Data Center</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/register.css?v=2">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">
+      <img src="../images/nba-logo.png" alt="NBA 官方标志" class="nav-logo">NBA Legendary Data Center
+    </div>
+    <ul class="nav">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="players.html">球员查询</a>
+        <ul class="sub-nav">
+          <li><a href="players.html?pos=PG">控球后卫</a></li>
+          <li><a href="players.html?pos=SG">得分后卫</a></li>
+          <li><a href="players.html?pos=SF">小前锋</a></li>
+          <li><a href="players.html?pos=PF">大前锋</a></li>
+          <li><a href="players.html?pos=C">中锋</a></li>
+        </ul>
+      </li>
+      <li><a href="compare.html">球员对比</a></li>
+      <li><a href="honors.html">荣誉殿堂</a></li>
+      <li><a href="teams.html">球队数据</a></li>
+      <li class="active"><a href="register.html">球迷注册</a></li>
+      <li class="bgm-li"><button class="bgm-btn" id="bgmBtn" type="button" aria-label="播放背景音乐" title="播放背景音乐"><svg class="bgm-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 17.4V6L18.5 4.2v11.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.7" cy="17.5" r="2.4" stroke="currentColor" stroke-width="2"/><circle cx="16.2" cy="15.6" r="2.4" stroke="currentColor" stroke-width="2"/></svg><span class="bgm-bars" aria-hidden="true"><i></i><i></i><i></i></span></button></li>
+    </ul>
+  </div>
+</header>
+
+<div class="container reg-wrap">
+
+  <!-- ============ 注册页专属版式：左侧深色信息栏 + 右侧表单台 ============ -->
+  <div class="reg-shell">
+
+    <aside class="reg-aside">
+      <p class="reg-kicker">JOIN THE COMMUNITY</p>
+      <h1>加入<br><em>球迷社区</em></h1>
+      <p class="reg-lede">留下你的主队、最爱球星与看球宣言，生成一张专属球迷档案卡。</p>
+
+      <ol class="reg-steps">
+        <li><span>01</span>填写账号信息</li>
+        <li><span>02</span>完善球迷资料</li>
+        <li><span>03</span>提交并生成档案卡</li>
+      </ol>
+
+      <div class="reg-stat-row">
+        <div><b>76</b><span>位巨星</span></div>
+        <div><b>1916</b><span>条赛季数据</span></div>
+        <div><b>159</b><span>枚戒指</span></div>
+      </div>
+
+      <div class="reg-tips">
+        <b>注册后可以做什么</b>
+        <ul>
+          <li>资料保存在浏览器本地，随时回来查询</li>
+          <li>点一下头像就能放大查看</li>
+          <li>支持按昵称 / 邮箱 / 球星搜索</li>
+        </ul>
+      </div>
+
+      <p class="reg-note">本页集中演示第 12 章「表单」、第 13 章「HTML5 表单」与第 15 章「JavaScript 事件」中的表单验证。</p>
+    </aside>
+
+    <div class="reg-main">
+
+  <!-- onsubmit / onreset 表单事件 -->
+  <form name="regForm" class="reg-form" action="#" method="post"
+        onsubmit="return checkForm()" onreset="return onResetForm()">
+
+    <p class="reg-req-note"><i class="req">*</i> 为必填项，其余为选填</p>
+
+    <!-- 隐藏域 -->
+    <input type="hidden" name="from" value="nba-site">
+
+    <fieldset>
+      <legend>账号信息</legend>
+
+      <div class="form-row">
+        <label class="head" for="uname">昵称<i class="req">*</i>：</label>
+        <!-- 焦点事件 + 键盘事件 + HTML5 required/placeholder -->
+        <input type="text" id="uname" name="uname" required placeholder="请输入昵称（至少2个字符）"
+               onfocus="onFocusInput(this,'tip-name','请输入 2 个字符以上')"
+               onblur="onBlurCheck(this,'tip-name',2,'昵称')"
+               onkeyup="countName()">
+        <span class="tip" id="tip-name"></span>
+        <span class="tip" id="name-count" style="color:#888"></span>
+      </div>
+
+      <div class="form-row">
+        <label class="head" for="pwd">密码<i class="req">*</i>：</label>
+        <input type="password" id="pwd" name="pwd" required placeholder="至少6位"
+               onfocus="onFocusInput(this,'tip-pwd','密码至少 6 位')"
+               onblur="onBlurCheck(this,'tip-pwd',6,'密码')">
+        <span class="tip" id="tip-pwd"></span>
+      </div>
+
+      <div class="form-row">
+        <label class="head" for="email">邮箱<i class="req">*</i>：</label>
+        <!-- HTML5 新增 input 类型：email -->
+        <input type="email" id="email" name="email" required placeholder="name@example.com">
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>球迷资料</legend>
+
+      <div class="form-row">
+        <label class="head">性别：</label>
+        <!-- 单选按钮 -->
+        <input type="radio" name="gender" value="男" id="g1" checked><label for="g1">男</label>
+        <input type="radio" name="gender" value="女" id="g2"><label for="g2">女</label>
+        <input type="radio" name="gender" value="保密" id="g3"><label for="g3">保密</label>
+      </div>
+
+      <div class="form-row">
+        <label class="head" for="birth">出生日期：</label>
+        <!-- HTML5 新增 input 类型：date -->
+        <input type="date" id="birth" name="birth" min="1950-01-01" max="2015-12-31">
+
+        <label for="age">球龄：</label>
+        <!-- HTML5 新增 input 类型：number -->
+        <input type="number" id="age" name="age" min="0" max="70" step="1" value="3" style="width:70px"> 年
+      </div>
+
+      <div class="form-row">
+        <label class="head" for="fav">最爱球星：</label>
+        <!-- 下拉列表框 -->
+        <select id="fav" name="fav">
+          <option>迈克尔·乔丹</option>
+          <option>科比·布莱恩特</option>
+          <option>勒布朗·詹姆斯</option>
+          <option>卡里姆·贾巴尔</option>
+          <option>魔术师约翰逊</option>
+          <option>拉里·伯德</option>
+          <option>蒂姆·邓肯</option>
+          <option>沙奎尔·奥尼尔</option>
+        </select>
+
+        <label for="color">主队颜色：</label>
+        <!-- HTML5 新增 input 类型：color -->
+        <input type="color" id="color" name="color" value="#0d1b3e">
+      </div>
+
+      <div class="form-row">
+        <label class="head">感兴趣的栏目：</label>
+        <!-- 复选框 -->
+        <input type="checkbox" name="fav" value="常规赛数据" id="c1" checked><label for="c1">常规赛数据</label>
+        <input type="checkbox" name="fav" value="季后赛数据" id="c2"><label for="c2">季后赛数据</label>
+        <input type="checkbox" name="fav" value="球队荣誉" id="c3"><label for="c3">球队荣誉</label>
+        <input type="checkbox" name="fav" value="历史排行" id="c4"><label for="c4">历史排行</label>
+      </div>
+
+      <div class="form-row">
+        <label class="head" for="level">看球热情：</label>
+        <!-- HTML5 新增 input 类型：range -->
+        <input type="range" id="level" name="level" min="1" max="10" value="8"
+               oninput="document.getElementById('level-v').innerHTML=this.value">
+        <b id="level-v" class="hl">8</b> / 10
+      </div>
+
+      <div class="form-row">
+        <label class="head" for="avatar">上传头像：</label>
+        <!-- 文件选择框 -->
+        <input type="file" id="avatar" name="avatar" accept="image/*">
+        <!-- 选完图立刻预览（JS 用 FileReader 读成 dataURL），点图片可看大图 -->
+        <div class="ava-preview" id="avaBox">
+          <img id="avatar-preview" class="avatar-preview" alt="头像预览" title="点击查看大图">
+          <span class="ava-meta" id="ava-meta"></span>
+        </div>
+        <span class="tip" id="tip-avatar"></span>
+      </div>
+
+      <div class="form-row">
+        <label class="head" for="intro">个人宣言：</label>
+        <!-- 多行文本输入框 -->
+        <textarea id="intro" name="intro" rows="4" cols="50" maxlength="100"
+                  placeholder="写下你与篮球的故事……（100 字以内）"></textarea>
+      </div>
+
+      <div class="form-row">
+        <label class="head"></label>
+        <input type="checkbox" id="agree" name="agree">
+        <label for="agree"><i class="req">*</i> 我已阅读并同意<a href="#" id="pactLink">《球迷社区公约》</a></label>
+      </div>
+    </fieldset>
+
+    <div class="form-row reg-submit">
+      <!-- 提交 / 重置 / 图像按钮 -->
+      <input type="submit" class="btn" value="提交注册">
+      <input type="reset" class="btn" value="重置表单">
+      <input type="image" src="../images/ball.svg" width="40" height="40" alt="篮球提交按钮"
+             title="图像按钮：也可以提交表单" style="vertical-align:middle">
+    </div>
+  </form>
+
+    </div><!-- /.reg-main -->
+  </div><!-- /.reg-shell -->
+
+  <!-- ============ 已注册球迷查询（数据存在浏览器 localStorage） ============ -->
+  <section class="reg-lookup">
+    <div class="reg-lookup-head">
+      <h2>已注册球迷查询 <small>按昵称 / 邮箱 / 最爱球星搜索</small></h2>
+      <span class="fan-count" id="fanCount"></span>
+    </div>
+    <div class="fan-tools">
+      <input type="text" id="fanSearch" placeholder="输入昵称、邮箱或球星名，实时筛选…" autocomplete="off">
+      <button type="button" class="btn btn-w" id="fanClear">清空全部</button>
+    </div>
+    <div class="fan-list" id="fanList"></div>
+  </section>
+
+</div>
+
+<!-- ============ 弹层：社区公约 / 头像大图 ============ -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true">
+    <button type="button" class="modal-x" id="modalX" aria-label="关闭">×</button>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<a id="back-top" href="#top" title="回到顶部">↑</a>
+
+<footer class="site-footer">
+  <p>Web 前端期末作业 · NBA 历史球员数据查询网站</p>
+  <p>HTML5 + CSS3 + JavaScript ｜ 版权所有 © <span id="year"></span> //taylor/ ｜ <a href="mailto:3421462783@qq.com?subject=NBA%20Legends%20%E7%BD%91%E7%AB%99%E5%8F%8D%E9%A6%88">联系我们</a></p>
+</footer>
+
+<script src="../js/data.js" defer></script>
+<script src="../js/main.js" defer></script>
+<script src="../js/register.js" defer></script>
+<script src="../js/bgm.js" defer></script>
+</body>
+</html>
